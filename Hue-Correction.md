@@ -26,8 +26,11 @@ For example the simplest way to add Reinhard would be adding these 3 lines to yo
 You can go a step further and add a slider in addon.cpp to control the lerp's strength (default to 1.f).
 
 We got multiple tonemappers we can use for Hue Correction:
+
 `renodx::tonemap::Reinhard(untonemapped)`
-`renodx::tonemap::uncharted2::BT709(untonemapped),`
+
+`renodx::tonemap::uncharted2::BT709(untonemapped)`
+
 -- Add more later --
 
 If you cant settle on a form of Hue Correction, you can always have multiple in your mod!

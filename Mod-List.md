@@ -1,7 +1,12 @@
 - List of RenoDX mods from multiple developers
 - Note: If the download link doesn't work, try in 10 minutes -- Github is compiling a new version!
 
-- Main list:
+- Quick Installation guide:
+1) Install the latest Reshade version with addon support ( <https://reshade.me/> ) 
+
+2) Go to the game's folder, and drop the .addon file in the folder Reshade was installed to
+
+3) Enjoy!
 
 # Modded Games
 

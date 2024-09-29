@@ -59,3 +59,5 @@
 * [The Evil Within 2](https://marat569.github.io/renodx/renodx-tew2.addon64)
 
 * [Yakuza Kiwami 1](https://marat569.github.io/renodx/renodx-kiwami1.addon64) !Beta! *Has some compatability with Yakuza: 0
+
+* [Shin Megami Tensei V: Vengeance](https://marat569.github.io/renodx/renodx-smt5.addon64)

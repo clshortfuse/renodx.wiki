@@ -47,7 +47,7 @@
 | Tunic                            | ShortFuse        | [Nexus Mods](https://www.nexusmods.com/tunic/mods/8) &middot; [Snapshot](https://clshortfuse.github.io/renodx/renodx-tunic.addon64)                                          |                     :white_check_mark:                     |
 | The Witness                      | ShortFuse        | [Snapshot](https://clshortfuse.github.io/renodx/renodx-thewitness.addon64)                                                                                                   |                       :construction:                       |
 | V Rising                         | NotVoosh         | [Snapshot](https://notvoosh.github.io/renodx/renodx-vrising.addon64)                                                                                                         |                     :white_check_mark:                     |
-| Yakuza Kiwami 1                  | Marat            | [Snapshot](https://marat569.github.io/renodx/renodx-kiwami1.addon64)                                                                                                         |                       [:construction:](Beta/Unfinished, some times of day might not be setup)                       |
+| Yakuza Kiwami 1                  | Marat            | [Snapshot](https://marat569.github.io/renodx/renodx-kiwami1.addon64)                                                                                                         |                       [:construction:](# "Beta/Unfinished, some times of day might not be setup")                       |
 
 *Note: Snapshot builds may not be stable*
 

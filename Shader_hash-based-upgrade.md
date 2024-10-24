@@ -89,7 +89,7 @@ extern "C" __declspec(dllexport) constexpr const char* DESCRIPTION = "RenoDX for
 ```
 
 
-Then you need the following mod and upgrade settings. Again ignore wrapping blocs:
+Then you need the following mod and upgrade settings. We also load above's functions. Again ignore wrapping blocs.
 ```cpp
 //----what usually preceeds in addon.cpp----//
 BOOL APIENTRY DllMain(HMODULE h_module, DWORD fdw_reason, LPVOID lpv_reserved) {

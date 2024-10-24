@@ -1,6 +1,8 @@
-*This page is a WIP, just writing up something to get the wiki going*
+### Hue Correction: Essential for Accurate Color Representation in HDR
 
-Hue Correction is probably the savior of most RenoDX mods. When we feed a game's `untonemapped` image to the tonemapper, colors might start to go all over the place. Especially if the game has no tonemapper, and all we have to work with is `untonemapped`.
+Hue Correction is crucial in RenoDX mods for preserving the original color intent of games when transitioning from SDR to HDR. In many SDR-developed games, hue shifts often occur not by initial design but as artifacts of the display technology or the color processing methods used. Developers typically adjust their visual assets and color grading to compensate for these shifts, leading to in-game colors that may significantly differ from their original textures. For instance, in games like *Dark Souls*, fire textures that are pink in their raw form might appear orange or yellow in-game, a result of such compensations for hue shifts in SDR.
+
+To ensure that these adjusted hues translate correctly in HDR and reflect the developers' adapted vision, implementing Hue Correction is necessary. This process accurately emulates the hue shifts that occur in SDR, maintaining the visual integrity and intended appearance of the game.
 
 Below is an example from Atelier Sophie 1, where without hue correction bright oranges become carrot colored:
 
@@ -11,27 +13,42 @@ Below is an example from Atelier Sophie 1, where without hue correction bright o
 ![sophie1 reinhard](https://github.com/user-attachments/assets/5ccc2654-8664-422c-9bec-a4cdc08a4824)
 
 
-Adding Hue Correction to your project is only a few lines, and there is almost no downside.
+Adding Hue Correction to your RenoDX project involves only a few lines of code and is typically straightforward. Here’s a basic implementation using the Reinhard tonemapper for Hue Correction:
 
-For example the simplest way to add Reinhard would be adding these 3 lines to your config builder:
+Add these 3 lines to your config builder to control hue correction with a variable `toneMapHueCorrection`:
 ```hlsl
     config.hue_correction_type = renodx::tonemap::config::hue_correction_type::CUSTOM;
     config.hue_correction_color = renodx::tonemap::Reinhard(untonemapped);
-    config.hue_correction_strength = 1.f;
+    config.hue_correction_strength = injectedData.toneMapHueCorrection;
 ```
+Hue Correction is also part of the `UserColorGrading()` function:
+```hlsl
+  hueCorrected = renodx::color::grade::UserColorGrading(
+      untonemapped,
+      1.f,                                         // Exposure
+      1.f,                                         // Highlights
+      1.f,                                         // Shadows
+      1.f,                                         // Contrast
+      1.f,                                         // Saturation
+      0.f,                                         // Dechroma
+      injectedData.toneMapHueCorrection,           // Hue Correction Strength
+      renodx::tonemap::Reinhard(untonemapped);
+```
+Hue Correction can also be applied separately:
+```hlsl
+    correctedHue = renodx::color::correct::Hue(incorrectHue, renodx::tonemap::Reinhard(untonemapped))
+```
+Hue Correction can be used with any of RenoDX's built in tonemappers:
 
-You can go a step further and add a slider in addon.cpp to control the `hue_correction_strength` parameter with a variable.
-
-We got multiple tonemappers we can use for Hue Correction:
-
-`renodx::tonemap::Reinhard(untonemapped)`
-
-`renodx::tonemap::uncharted2::BT709(untonemapped)`
-
--- Add more later --
+```hlsl
+    renodx::tonemap::Reinhard(untonemapped)
+    renodx::tonemap::uncharted2::BT709(untonemapped)
+    renodx::tonemap::ACESFittedAP1(untonemapped)
+```
+Ideally, developers should use the game's vanilla tonemapper, but in cases where games clamp with `saturate()` a tonemapper like `Uncharted2` should ideally be used insteade
 
 If you cant settle on a form of Hue Correction, you can always have multiple in your mod!
-For example Atelier Sophie 1 has a slider that lets the user select either no hue correction, Reinhard, or Uncharted II
+For example Atelier Sophie 1 has a slider that lets the user select either no hue correction, Reinhard, or Uncharted2
 
 Example code: <https://github.com/marat569/renodx/blob/2f9f9f95283749023f18fa70a38a4f371d26ffd4/src/games/sophie1/tonemapper.hlsl#L42>
 

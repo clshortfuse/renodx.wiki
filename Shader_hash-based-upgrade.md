@@ -117,7 +117,6 @@ BOOL APIENTRY DllMain(HMODULE h_module, DWORD fdw_reason, LPVOID lpv_reserved) {
 ```
 ```cpp
 //----what usually follows in addon.cpp----//
-}  // namespace
       break;
     case DLL_PROCESS_DETACH:
       reshade::unregister_addon(h_module);

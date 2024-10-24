@@ -45,7 +45,7 @@ Hue Correction can be used with any of RenoDX's built in tonemappers:
     renodx::tonemap::uncharted2::BT709(untonemapped)
     renodx::tonemap::ACESFittedAP1(untonemapped)
 ```
-Ideally, developers should use the game's vanilla tonemapper, but in cases where games clamp with `saturate()` a tonemapper like `Uncharted2` should ideally be used insteade
+Ideally, developers should use the game's vanilla tonemapper for hue correction, but in cases where games clamp with `saturate()` a tonemapper such as `Uncharted2` should be used instead.
 
 If you cant settle on a form of Hue Correction, you can always have multiple in your mod!
 For example Atelier Sophie 1 has a slider that lets the user select either no hue correction, Reinhard, or Uncharted2

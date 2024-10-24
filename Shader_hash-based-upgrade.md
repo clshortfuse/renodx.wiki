@@ -1,4 +1,4 @@
-Here is what's required to upgrade targets based on shader hashes. Everything happens in addon.cpp file (([example](https://github.com/clshortfuse/renodx/blob/bed5eb6bdcc2af41802b996eb1d9e8d1285c1784/src/games/sleepingdogsde/addon.cpp#L174)).
+Here is what's required to upgrade targets based on shader hashes. Everything happens in addon.cpp file ([example](https://github.com/clshortfuse/renodx/blob/bed5eb6bdcc2af41802b996eb1d9e8d1285c1784/src/games/sleepingdogsde/addon.cpp#L174)).
 
 The following functions can be placed in namespace. Ignore wrapping blocs, they're just indicators:
 ```cpp

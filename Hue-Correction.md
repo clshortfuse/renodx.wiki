@@ -14,7 +14,7 @@ Below is an example from Atelier Sophie 1, where without hue correction bright o
 Adding Hue Correction to your project is only a few lines, and there is almost no downside.
 
 For example the simplest way to add Reinhard would be adding these 3 lines to your config builder:
-```csharp
+```hlsl
     config.hue_correction_type = renodx::tonemap::config::hue_correction_type::CUSTOM;
     config.hue_correction_color = renodx::tonemap::Reinhard(untonemapped);
     config.hue_correction_strength = 1.f;

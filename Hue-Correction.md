@@ -24,7 +24,7 @@ You can go a step further and add a slider in addon.cpp to control the `hue_corr
 
 We got multiple tonemappers we can use for Hue Correction:
 
-`hlsl renodx::tonemap::Reinhard(untonemapped)`
+`renodx::tonemap::Reinhard(untonemapped)`
 
 `renodx::tonemap::uncharted2::BT709(untonemapped)`
 

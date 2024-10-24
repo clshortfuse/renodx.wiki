@@ -16,11 +16,8 @@ Adding Hue Correction to your project is only a few lines, and there is almost n
 For example the simplest way to add Reinhard would be adding these 3 lines to your config builder:
 ```cpp
     config.hue_correction_type = renodx::tonemap::config::hue_correction_type::CUSTOM;
-    config.hue_correction_color = lerp(
-      untonemapped,
-      renodx::tonemap::Reinhard(untonemapped),
-      1.f);
-    config.hue_correction_strength = 1.f;
+    config.hue_correction_color = renodx::tonemap::Reinhard(untonemapped);
+    config.hue_correction_strength = injectedData.toneMapHueCorrection; // float
 ```
 
 You can go a step further and add a slider in addon.cpp to control the lerp's strength (default to 1.f).

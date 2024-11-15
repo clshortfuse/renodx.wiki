@@ -58,7 +58,7 @@ As for the slider in addon.cpp: https://github.com/marat569/renodx/blob/2f9f9f95
 
 One of the most common hue shifts when upgrading a game to HDR is blue to cyan; where the SDR image is blue -- but the HDR output with no hue correction starts to shift towards cyan
 
-* Typically things will shift towards complementary colors (especially yellow/cyan) because they can get much brighter than red/blue; which kind of makes it difficult to guess the correct hue going from sdr to hdr* - Dylan (HDR Den Discord)
+* *Typically things will shift towards complementary colors (especially yellow/cyan) because they can get much brighter than red/blue; which kind of makes it difficult to guess the correct hue going from sdr to hdr* - Dylan (HDR Den Discord)
 
 
 SDR: 

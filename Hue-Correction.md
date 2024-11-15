@@ -54,7 +54,7 @@ Example code: <https://github.com/marat569/renodx/blob/2f9f9f95283749023f18fa70a
 
 As for the slider in addon.cpp: https://github.com/marat569/renodx/blob/2f9f9f95283749023f18fa70a38a4f371d26ffd4/src/games/sophie1/addon.cpp#L88
 
-## Example: Blue to Cyan hue shift
+## Example: Blue to Cyan Hue Shift
 
 One of the most common hue shifts when upgrading a game to HDR is blue to cyan; where the SDR image is blue -- but the HDR output with no hue correction starts to shift towards cyan
 

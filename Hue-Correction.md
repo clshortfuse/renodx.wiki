@@ -53,3 +53,26 @@ For example Atelier Sophie 1 has a slider that lets the user select either no hu
 Example code: <https://github.com/marat569/renodx/blob/2f9f9f95283749023f18fa70a38a4f371d26ffd4/src/games/sophie1/tonemapper.hlsl#L42>
 
 As for the slider in addon.cpp: https://github.com/marat569/renodx/blob/2f9f9f95283749023f18fa70a38a4f371d26ffd4/src/games/sophie1/addon.cpp#L88
+
+## Example: Blue to Cyan hue shift
+
+One of the most common hue shifts when upgrading a game to HDR is blue to cyan; where the SDR image is blue -- but the HDR output with no hue correction starts to shift towards cyan
+
+SDR: 
+
+![SDR head 1](https://github.com/user-attachments/assets/a2c56414-2789-467a-b7c6-429741c9a88c)
+
+HDR (Frostbite, no hue correction): 
+
+![frostbite head no hue](https://github.com/user-attachments/assets/ebfdbfa7-0f4e-41e0-bc90-f114602c42b3)
+
+If you compare the above two images, you can see the the HDR head is starting to shift torwards Cyan.
+
+Here is the same head, same tonemapper, but with `renodx::tonemap::Reinhard(untonemapped);` hue correction at 0.5f strength
+![frostbite head  5 reinhard](https://github.com/user-attachments/assets/1d3479e5-6654-442a-835e-72014b4ee90e)
+
+*The game used as an example has no vanilla color/sdr tonemapper, so we're applying Reinhard on `untonemapped` or the raw hdr render*
+
+One line of code fixed our magical head's color! 
+
+

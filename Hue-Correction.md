@@ -72,6 +72,7 @@ HDR (Frostbite, no hue correction):
 If you compare the above two images, you can see the the HDR head is starting to shift torwards Cyan.
 
 Here is the same head, same tonemapper, but with `renodx::tonemap::Reinhard(untonemapped);` hue correction at 0.5f strength
+
 ![frostbite head  5 reinhard](https://github.com/user-attachments/assets/1d3479e5-6654-442a-835e-72014b4ee90e)
 
 *The game used as an example has no vanilla color/sdr tonemapper, so we're applying Reinhard on `untonemapped` or the raw hdr render*

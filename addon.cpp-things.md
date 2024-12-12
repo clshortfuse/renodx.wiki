@@ -1,3 +1,47 @@
+###Final shader
+
+Example: [addon.cpp](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/addon.cpp#L249) / [final pixel](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/swap_chain_proxy_pixel_shader.ps_4_0.hlsl) / [final vertex](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/swap_chain_proxy_vertex_shader.vs_4_0.hlsl)
+
+Required in addon.cpp:
+```cpp
+      renodx::mods::swapchain::use_resource_cloning = true;
+      renodx::mods::swapchain::swap_chain_proxy_vertex_shader = {
+          _swap_chain_proxy_vertex_shader,
+          _swap_chain_proxy_vertex_shader + sizeof(_swap_chain_proxy_vertex_shader),
+      };
+      renodx::mods::swapchain::swap_chain_proxy_pixel_shader = {
+          _swap_chain_proxy_pixel_shader,
+          _swap_chain_proxy_pixel_shader + sizeof(_swap_chain_proxy_pixel_shader),
+      };
+
+  renodx::mods::swapchain::Use(fdw_reason, &shader_injection);
+```
+
+swap_chain_proxy_vertex_shader.vs_X_X.hlsl content:
+```cpp
+void main(uint id : SV_VERTEXID, out float4 pos : SV_POSITION,
+          out float2 uv : TEXCOORD0) {
+  uv.x = (id == 1) ? 2.0 : 0.0;
+  uv.y = (id == 2) ? 2.0 : 0.0;
+  pos = float4(uv * float2(2.0, -2.0) + float2(-1.0, 1.0), 0.0, 1.0);
+}
+```
+
+swap_chain_proxy_pixel_shader.ps_X_X.hlsl content:
+```cpp
+Texture2D t0 : register(t0);
+SamplerState s0 : register(s0);
+float4 main(float4 vpos : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET {
+  float4 color = t0.Sample(s0, uv);
+  color.rgb = STUFF;
+  color.a = 1.f;
+  return color;
+}
+```
+
+
+###Shader_hash based upgrade
+
 Here is what's required to upgrade targets based on shader hashes. Everything happens in addon.cpp file ([example](https://github.com/clshortfuse/renodx/blob/bed5eb6bdcc2af41802b996eb1d9e8d1285c1784/src/games/sleepingdogsde/addon.cpp#L174)).
 
 The following functions can be placed in namespace. Ignore wrapping blocs, they're just indicators:

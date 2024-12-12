@@ -1,4 +1,4 @@
-###Final shader
+### Final shader
 
 Example: [addon.cpp](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/addon.cpp#L249) / [final pixel](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/swap_chain_proxy_pixel_shader.ps_4_0.hlsl) / [final vertex](https://github.com/clshortfuse/renodx/blob/main/src/games/ffx/swap_chain_proxy_vertex_shader.vs_4_0.hlsl)
 
@@ -40,7 +40,7 @@ float4 main(float4 vpos : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET {
 ```
 
 
-###Shader_hash based upgrade
+### Shader_hash based upgrade
 
 Here is what's required to upgrade targets based on shader hashes. Everything happens in addon.cpp file ([example](https://github.com/clshortfuse/renodx/blob/bed5eb6bdcc2af41802b996eb1d9e8d1285c1784/src/games/sleepingdogsde/addon.cpp#L174)).
 

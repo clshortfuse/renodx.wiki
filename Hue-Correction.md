@@ -80,3 +80,5 @@ Here is the same head, same tonemapper, but with `renodx::tonemap::Reinhard(unto
 One line of code fixed our magical head's color! 
 
 
+Also see:
+[HDR color grading and display in Frostbite Slides 35-44](https://www.ea.com/frostbite/news/high-dynamic-range-color-grading-and-display-in-frostbite)

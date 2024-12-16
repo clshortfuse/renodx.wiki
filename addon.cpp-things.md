@@ -4,7 +4,7 @@ Example: [addon.cpp](https://github.com/clshortfuse/renodx/blob/main/src/games/f
 
 Required in addon.cpp:
 ```cpp
-      renodx::mods::swapchain::use_resource_cloning = true;
+      renodx::mods::swapchain::use_resource_cloning = true; // OR renodx::mods::swapchain::swapchain_proxy_compatibility_mode = true;
       renodx::mods::swapchain::swap_chain_proxy_vertex_shader = {
           _swap_chain_proxy_vertex_shader,
           _swap_chain_proxy_vertex_shader + sizeof(_swap_chain_proxy_vertex_shader),
@@ -16,6 +16,7 @@ Required in addon.cpp:
 
   renodx::mods::swapchain::Use(fdw_reason, &shader_injection);
 ```
+Note: compatibility_mode allows [REST](https://github.com/4lex4nder/ReshadeEffectShaderToggler) to access resources drawn on swapchain. Otherwise, cloning is preferred for efficiency (& possibly quality with 10bit swapchain).
 
 swap_chain_proxy_vertex_shader.vs_X_X.hlsl content:
 ```cpp

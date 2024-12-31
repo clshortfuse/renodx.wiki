@@ -92,7 +92,13 @@
 | Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Hi-Fi Rush                |   :construction:   |                                            |
 | Infinity Nikki            | :white_check_mark: |                                            |
+| Kena: Bridge of Spirits   | :white_check_mark: |                                            |
 | The Thaumaturge           | :white_check_mark: |                                            |
+| Psychonauts 2             | :white_check_mark: |                                            |
+| Romance Saga 2            | :white_check_mark: |                                            |
+| Sand Land                 | :white_check_mark: |                                            |
+| Stray                     | :white_check_mark: |                                            |
+| Visions of Mana           | :white_check_mark: |                                            |
 | Wuthering Waves           |   :construction:   | Missing output shaders, Hook with SpecialK |
 
 *Note: Snapshot builds may not be stable*

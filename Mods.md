@@ -90,8 +90,9 @@
 | Name                      |       Status       | Notes                                      |
 | :------------------------ | :----------------: | :----------------------------------------- |
 | Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Hi-Fi Rush                |   :construction:   |                                            |
+| Ghostrunner 2             | :white_check_mark: | Limited to BT709                           |
 | Infinity Nikki            | :white_check_mark: |                                            |
+| Hi-Fi Rush                |   :construction:   |                                            |
 | Kena: Bridge of Spirits   | :white_check_mark: |                                            |
 | The Thaumaturge           | :white_check_mark: |                                            |
 | Psychonauts 2             | :white_check_mark: |                                            |

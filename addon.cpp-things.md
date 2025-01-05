@@ -5,14 +5,8 @@ Example: [addon.cpp](https://github.com/clshortfuse/renodx/blob/main/src/games/f
 Required in addon.cpp:
 ```cpp
       renodx::mods::swapchain::use_resource_cloning = true; // OR renodx::mods::swapchain::swapchain_proxy_compatibility_mode = true;
-      renodx::mods::swapchain::swap_chain_proxy_vertex_shader = {
-          _swap_chain_proxy_vertex_shader,
-          _swap_chain_proxy_vertex_shader + sizeof(_swap_chain_proxy_vertex_shader),
-      };
-      renodx::mods::swapchain::swap_chain_proxy_pixel_shader = {
-          _swap_chain_proxy_pixel_shader,
-          _swap_chain_proxy_pixel_shader + sizeof(_swap_chain_proxy_pixel_shader),
-      };
+      renodx::mods::swapchain::swap_chain_proxy_vertex_shader = __swap_chain_proxy_vertex_shader;
+      renodx::mods::swapchain::swap_chain_proxy_pixel_shader = __swap_chain_proxy_pixel_shader;
 
   renodx::mods::swapchain::Use(fdw_reason, &shader_injection);
 ```

@@ -96,6 +96,8 @@
 | Hi-Fi Rush                |   :construction:   |                                            |
 | Kena: Bridge of Spirits   | :white_check_mark: |                                            |
 | The Thaumaturge           | :white_check_mark: |                                            |
+| The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
+| The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
 | Psychonauts 2             | :white_check_mark: |                                            |
 | Romance Saga 2            | :white_check_mark: |                                            |
 | Sand Land                 | :white_check_mark: |                                            |

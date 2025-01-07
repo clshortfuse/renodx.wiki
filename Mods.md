@@ -101,6 +101,7 @@
 | Infinity Nikki            | :white_check_mark: |                                            |
 | Hi-Fi Rush                |   :construction:   |                                            |
 | Kena: Bridge of Spirits   | :white_check_mark: |                                            |
+| Kingdom Hearts III        | :white_check_mark: |                                            |
 | The Thaumaturge           | :white_check_mark: |                                            |
 | The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
 | The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
@@ -109,6 +110,7 @@
 | Romance Saga 2            | :white_check_mark: |                                            |
 | Sand Land                 | :white_check_mark: |                                            |
 | Stray                     | :white_check_mark: |                                            |
+| System Shock Remake       | :white_check_mark: |                                            |
 | Visions of Mana           | :white_check_mark: |                                            |
 | Witchfire                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                  |
 | Wuthering Waves           |   :construction:   | Missing output shaders, Hook with SpecialK |

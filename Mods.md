@@ -116,8 +116,9 @@
 ### Related Mods
 | Name                                          | Maintainer       | Links                                                                                                                                                                                                                                                                                      |                                   Status                                    |
 | :-------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------: |
+| Kingdom Come: Deliverance - Luma Native HDR                                  | Lilium & Ersh |                                                                                                   |                               :construction:                                |
 | Prey Remastered - Luma| Pumbo            | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)                                                                                             |                             :white_check_mark:                              |
-| Luma - Native HDR and more                                  | Ersh, Pumbo, Nukem, Lilium, & ShortFuse       | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)                                                                                                   |                               :white_check_mark:                                |
+| Starfield Luma - Native HDR and more                                  | Ersh, Pumbo, Nukem, Lilium, & ShortFuse       | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)                                                                                                   |                               :white_check_mark:                                |
 
 ### Installation
 

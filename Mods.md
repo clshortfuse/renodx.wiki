@@ -96,9 +96,11 @@
 | Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Dragon Ball Z: Kakarot    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.|
 | Echo Point Nova           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
+| Evil West                 | :white_check_mark: |                                            |
 | Ghostrunner 2             | :white_check_mark: | Limited to BT709                           |
 | Guilty Gear Strive        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some corruption in character selection. Tension meter is bright. |
 | Infinity Nikki            | :white_check_mark: |                                            |
+| Journey to the Savage Planet | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS               |
 | Hi-Fi Rush                |   :construction:   |                                            |
 | Kena: Bridge of Spirits   | :white_check_mark: |                                            |
 | Kingdom Hearts III        | :white_check_mark: |                                            |
@@ -107,10 +109,17 @@
 | The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
 | Psychonauts 2             | :white_check_mark: |                                            |
 | Redout 2                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Romance Saga 2            | :white_check_mark: |                                            |
+| Romancing Saga 2          | :white_check_mark: |                                            |
 | Sand Land                 | :white_check_mark: |                                            |
+| Scarlet Nexus             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken. |
+| Severed Steel             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
+| Soulstice                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Stray                     | :white_check_mark: |                                            |
-| System Shock Remake       | :white_check_mark: |                                            |
+| Supraland                 | :white_check_mark: |                                            |
+| System Shock Remake       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
+| The Gunk                  | :white_check_mark: |                                            |
+| Twin Mirror               | :white_check_mark: |                                            |
+| Vampyr                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR. |
 | Visions of Mana           | :white_check_mark: |                                            |
 | Witchfire                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                  |
 | Wuthering Waves           |   :construction:   | Missing output shaders, Hook with SpecialK |

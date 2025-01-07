@@ -114,6 +114,7 @@
 *Note: Snapshot builds may not be stable*
 
 ### Related Mods
+| Name                                          | Maintainer       | Links                                                                                                                                                                                                                                                                                      |                                   Status                                    |
 | Prey Remastered - Luma| Pumbo            | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)                                                                                             |                             :white_check_mark:                              |
 | Luma - Native HDR and more                                  | Ersh, Pumbo, Nukem, Lilium, & ShortFuse       | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)                                                                                                   |                               :white_check_mark:                                |
 

@@ -91,6 +91,8 @@
 | Name                      |       Status       | Notes                                      |
 | :------------------------ | :----------------: | :----------------------------------------- |
 | Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
+| Dragon Ball Z: Kakarot    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors |
+| Echo Point Nova           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Ghostrunner 2             | :white_check_mark: | Limited to BT709                           |
 | Infinity Nikki            | :white_check_mark: |                                            |
 | Hi-Fi Rush                |   :construction:   |                                            |
@@ -99,10 +101,12 @@
 | The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
 | The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
 | Psychonauts 2             | :white_check_mark: |                                            |
+| Redout 2                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Romance Saga 2            | :white_check_mark: |                                            |
 | Sand Land                 | :white_check_mark: |                                            |
 | Stray                     | :white_check_mark: |                                            |
 | Visions of Mana           | :white_check_mark: |                                            |
+| Witchfire                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                  |
 | Wuthering Waves           |   :construction:   | Missing output shaders, Hook with SpecialK |
 
 *Note: Snapshot builds may not be stable*

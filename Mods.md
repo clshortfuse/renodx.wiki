@@ -108,7 +108,7 @@
 | The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
 | The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
 | Psychonauts 2             | :white_check_mark: |                                            |
-| Redout 2                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
+| Redout 2                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS, may crash       |
 | Romancing Saga 2          | :white_check_mark: |                                            |
 | Sand Land                 | :white_check_mark: |                                            |
 | Scarlet Nexus             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken. |

@@ -106,7 +106,7 @@
 | Kingdom Hearts III        | :white_check_mark: |                                            |
 | The Thaumaturge           | :white_check_mark: |                                            |
 | The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
-| The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT on _Emerald Vale_ |
+| The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_ |
 | Psychonauts 2             | :white_check_mark: |                                            |
 | Redout 2                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS, may crash       |
 | Romancing Saga 2          | :white_check_mark: |                                            |

@@ -96,7 +96,7 @@
 | Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Dragon Ball Z: Kakarot    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.|
 | Echo Point Nova           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Evil West                 | :white_check_mark: |                                            |
+| Evil West                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
 | Ghostrunner 2             | :white_check_mark: | Limited to BT709                           |
 | Guilty Gear Strive        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some corruption in character selection. Tension meter is bright. |
 | Infinity Nikki            | :white_check_mark: |                                            |

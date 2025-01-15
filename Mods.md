@@ -106,6 +106,7 @@
 | Hi-Fi Rush                |   :construction:   |                                            |
 | Kena: Bridge of Spirits   | :white_check_mark: |                                            |
 | Kingdom Hearts III        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Has issues with texture flickering. |
+| Life is Strange: True Colors | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS               |
 | The Thaumaturge           | :white_check_mark: |                                            |
 | The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
 | The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_ |

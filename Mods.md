@@ -38,7 +38,7 @@
 | Hades                                         | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fhades&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-hades.addon64)                                                                                                             |                               :construction:                                |
 | Hades 2                                       | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fhades2&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-hades2.addon64)                                                                                                           |                               :construction:                                |
 | Hollow Cocoon                                 | NotVoosh         | [Nexus Mods](https://www.nexusmods.com/hollowcocoon/mods/1) &middot; [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx?path=src%2Fgames%2Fhollowcocoon&label=Snapshot)](https://notvoosh.github.io/renodx/renodx-hollowcocoon.addon64)                                |                             :white_check_mark:                              |
-| Honkai: Star Rail                             | Maple            | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fhonkai-starrail&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-honkai-starrail.addon64)                                                                                             |                             :white_check_mark:                              |
+| Honkai: Star Rail                             | Maple            | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fhonkai-starrail&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-honkai-starrail.addon64)                                                                                         |                             :white_check_mark:                              |
 | Just Cause 4                                  | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fjustcause4&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-justcause4.addon64)                                                                                                   |                             :white_check_mark:                              |
 | Kingdoms of Amalur: Re-Reckoning              | NotVoosh         | [Nexus Mods](https://www.nexusmods.com/kingdomsofamalurrereckoning/mods/54/) &middot; [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx?path=src%2Fgames%2Fkoarr&label=Snapshot)](https://notvoosh.github.io/renodx/renodx-koarr.addon32)                             |                             :white_check_mark:                              |
 | L.A. Noire                                    | ShortFuse        | [Nexus Mods](https://www.nexusmods.com/lanoire/mods/6) &middot; [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Flanoire&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-lanoire.addon32)                                         |                             :white_check_mark:                              |
@@ -69,6 +69,7 @@
 | Resident Evil 4 Remake                        | Musa             | [Nexus Mods](https://www.nexusmods.com/residentevil42023/mods/3511)                                                                                                                                                                                                                        |                             :white_check_mark:                              |
 | Resident Evil 7                               | Musa             | [Nexus Mods](https://www.nexusmods.com/residentevil7/mods/152)                                                                                                                                                                                                                             |                             :white_check_mark:                              |
 | Resident Evil Village                         | Musa             | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Frevillage&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-revillage.addon64)                                                                                                     |                             :white_check_mark:                              |
+| Rise of the Tomb Raider                       | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Frisetombraider&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-risetombraider.addon64)                                                                                           |                             :white_check_mark:                              |
 | Sea of Stars                                  | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fseaofstars&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-seaofstars.addon64)                                                                                                   |                             :white_check_mark:                              |
 | Sea of Thieves                                | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fseaofthieves&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-seaofthieves.addon64)                                                                                               |         [:skull:](# "No longer supported because Easy Anti-Cheat")          |
 | Shadows: Awakening                            | NotVoosh         | [Nexus Mods](https://www.nexusmods.com/shadowsawakening/mods/3) &middot; [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx?path=src%2Fgames%2Fshadowsawakening&label=Snapshot)](https://notvoosh.github.io/renodx/renodx-shadowsawakening.addon64)                    |                               :construction:                                |
@@ -77,9 +78,9 @@
 | Sonic Generations                             | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fsonicgenerations&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-sonicgenerations.addon32)                                                                                       |                               :construction:                                |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl          | Ritsu            | [Nexus Mods](https://www.nexusmods.com/stalker2heartofchornobyl/mods/711) &middot; [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fstalker2&label=Snapshot)](https://mohannedelfatih.github.io/renodx/renodx-stalker2.addon64)                |                             :white_check_mark:                              |
 | Subnautica                                    | Akuru            | [![Snapshot](https://img.shields.io/github/last-commit/akuru-q/renodx?path=src%2Fgames%2Fsubnautica&label=Snapshot)](https://akuru-q.github.io/renodx/renodx-subnautica.addon64)                                                                                                           |                               :construction:                                |
-| Tactical Breach Wizards                            | Ritsu | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Ftacticalbreachwizards&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-tacticalbreachwizards.addon64)                                                                                                      |                             :white_check_mark:                              |
+| Tactical Breach Wizards                       | Ritsu            | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Ftacticalbreachwizards&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-tacticalbreachwizards.addon64)                                                                             |                             :white_check_mark:                              |
 | The Evil Within 2                             | Marat            | [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Ftew2&label=Snapshot)](https://marat569.github.io/renodx/renodx-tew2.addon64)                                                                                                                     |    [:construction:](# "Fully playable, just needs playtesting/feedback")    |
-| The Town of Light                             | Pumbo & Musa| [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fbatmanak&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-thetownoflight.addon64)                                                                                                      |                             :white_check_mark:                              |
+| The Town of Light                             | Pumbo & Musa     | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fbatmanak&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-thetownoflight.addon64)                                                                                                 |                             :white_check_mark:                              |
 | The Witness                                   | ShortFuse        | [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fthewitness&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-thewitness.addon64)                                                                                                   |                               :construction:                                |
 | Tunic                                         | ShortFuse        | [Nexus Mods](https://www.nexusmods.com/tunic/mods/8) &middot; [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Ftunic&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-tunic.addon64)                                               |                             :white_check_mark:                              |
 | UNCHARTED™: Legacy of Thieves Collection      | Musa             | [Nexus Mods](https://www.nexusmods.com/unchartedlegacyofthievescollection/mods/107)                                                                                                                                                                                                        |                             :white_check_mark:                              |
@@ -92,54 +93,54 @@
 
 ## Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
-| Name                      |       Status       | Notes                                      |
-| :------------------------ | :----------------: | :----------------------------------------- |
-| Amid Evil                 | :white_check_mark: |                                            |
-| Bloodstained: Ritual of the Night | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS          |
-| Crisis Core : FF7 Reunion | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Dragon Ball Z: Kakarot    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.|
-| Echo Point Nova           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Evil West                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Ghostrunner               | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS. DX12 crashes, use DX11 |
-| Ghostrunner 2             | :white_check_mark: | Limited to BT709                           |
-| Guilty Gear Strive        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some corruption in character selection. Tension meter is bright. |
-| Infinity Nikki            | :white_check_mark: |                                            |
-| Journey to the Savage Planet | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS               |
-| Hi-Fi Rush                |   :construction:   |                                            |
-| Kena: Bridge of Spirits   | :white_check_mark: |                                            |
-| Kingdom Hearts III        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Has issues with texture flickering. |
-| Life is Strange: True Colors | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS               |
-| The Thaumaturge           | :white_check_mark: |                                            |
-| The Outer Worlds          |   :construction:   | UI Brightness slider affects luminance of in-game lights|
-| The Outer Worlds: Spacer's Choice Edition | :construction: | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_ |
-| Persona 3 Reload            | :construction: | Upgrade B8G8R8A8_TYPELESS, map background is bright when animating in                                  |
-| Psychonauts 2             | :white_check_mark: |                                            |
-| Redout 2                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS, may crash       |
-| Romancing Saga 2          | :white_check_mark: |                                            |
-| Sand Land                 | :white_check_mark: |                                            |
-| Scarlet Nexus             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken. |
-| Severed Steel             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Soulstice                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| Stray                     | :white_check_mark: |                                            |
-| Supraland                 | :white_check_mark: |                                            |
-| System Shock Remake       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                  |
-| The Gunk                  | :white_check_mark: |                                            |
-| Twin Mirror               | :white_check_mark: |                                            |
-| Vampyr                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR. |
-| Visions of Mana           | :white_check_mark: |                                            |
-| Witchfire                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                  |
-| Wuthering Waves           |   :construction:   | Missing output shaders, Hook with SpecialK |
+| Name                                      |       Status       | Notes                                                                                       |
+| :---------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------ |
+| Amid Evil                                 | :white_check_mark: |                                                                                             |
+| Bloodstained: Ritual of the Night         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Crisis Core : FF7 Reunion                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Dragon Ball Z: Kakarot                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.                                                 |
+| Echo Point Nova                           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Evil West                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Ghostrunner                               | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS. DX12 crashes, use DX11                                           |
+| Ghostrunner 2                             | :white_check_mark: | Limited to BT709                                                                            |
+| Guilty Gear Strive                        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some corruption in character selection. Tension meter is bright. |
+| Infinity Nikki                            | :white_check_mark: |                                                                                             |
+| Journey to the Savage Planet              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Hi-Fi Rush                                |   :construction:   |                                                                                             |
+| Kena: Bridge of Spirits                   | :white_check_mark: |                                                                                             |
+| Kingdom Hearts III                        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Has issues with texture flickering.                              |
+| Life is Strange: True Colors              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| The Thaumaturge                           | :white_check_mark: |                                                                                             |
+| The Outer Worlds                          |   :construction:   | UI Brightness slider affects luminance of in-game lights                                    |
+| The Outer Worlds: Spacer's Choice Edition |   :construction:   | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_                 |
+| Persona 3 Reload                          |   :construction:   | Upgrade B8G8R8A8_TYPELESS, map background is bright when animating in                       |
+| Psychonauts 2                             | :white_check_mark: |                                                                                             |
+| Redout 2                                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS, may crash                                                        |
+| Romancing Saga 2                          | :white_check_mark: |                                                                                             |
+| Sand Land                                 | :white_check_mark: |                                                                                             |
+| Scarlet Nexus                             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken.                                  |
+| Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Stray                                     | :white_check_mark: |                                                                                             |
+| Supraland                                 | :white_check_mark: |                                                                                             |
+| System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| The Gunk                                  | :white_check_mark: |                                                                                             |
+| Twin Mirror                               | :white_check_mark: |                                                                                             |
+| Vampyr                                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR.                                 |
+| Visions of Mana                           | :white_check_mark: |                                                                                             |
+| Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                   |
+| Wuthering Waves                           |   :construction:   | Missing output shaders, Hook with SpecialK                                                  |
 
 *Note: Snapshot builds may not be stable*
 
 ### Related Mods
-| Name                                          | Maintainer       | Links                                                                                                                                                                                                                                                                                      |                                   Status                                    |
-| :-------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------: |
-| CONTROL - HDR Ultrawide DLSS RT Patch| Pumbo            | [Nexus Mods](https://www.nexusmods.com/control/mods/90)                                                                                             |                             :white_check_mark:                              |
-| DS2LightingEngine SotFS| Ganaboy            | [Nexus Mods](https://www.nexusmods.com/darksouls2/mods/1146)                                                                                             |                             :construction:                              |
-| Kingdom Come: Deliverance - Luma Native HDR                                  | Lilium & Ersh |                                                                                                   |                               :construction:                                |
-| Prey Remastered - Luma| Pumbo & Ersh           | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)                                                                                             |                             :white_check_mark:                              |
-| Starfield Luma - Native HDR and more                                  | Ersh, Pumbo, Nukem, Lilium, & ShortFuse       | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)                                                                                                   |                               :white_check_mark:                                |
+| Name                                        | Maintainer                              | Links                                                        |       Status       |
+| :------------------------------------------ | :-------------------------------------- | :----------------------------------------------------------- | :----------------: |
+| CONTROL - HDR Ultrawide DLSS RT Patch       | Pumbo                                   | [Nexus Mods](https://www.nexusmods.com/control/mods/90)      | :white_check_mark: |
+| DS2LightingEngine SotFS                     | Ganaboy                                 | [Nexus Mods](https://www.nexusmods.com/darksouls2/mods/1146) |   :construction:   |
+| Kingdom Come: Deliverance - Luma Native HDR | Lilium & Ersh                           |                                                              |   :construction:   |
+| Prey Remastered - Luma                      | Pumbo & Ersh                            | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)    | :white_check_mark: |
+| Starfield Luma - Native HDR and more        | Ersh, Pumbo, Nukem, Lilium, & ShortFuse | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)  | :white_check_mark: |
 
 ### Installation
 

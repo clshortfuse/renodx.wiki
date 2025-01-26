@@ -96,9 +96,9 @@ renodx::mods::shader::CustomShaders custom_shaders = {
     CustomShaderEntry(0xFFFFFFFF),
     CustomShaderEntry(0xFFFFFFF),
 
-    UpgradeRTVReplaceShader(0xFFFFFFFF),      // tonemapper 
+    UpgradeRTVReplaceShader(0xFFFFFFFF),      // tonemapper > upgrade RTV & replace shader
 
-    UpgradeRTVShader(0xFFFFFFFF),      // clamping resource 1
+    UpgradeRTVShader(0xFFFFFFFF),      // clamping resource 1 > upgrade RTV only
     UpgradeRTVShader(0xFFFFFFFF),      // clamping resource 2
   };
 

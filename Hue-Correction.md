@@ -41,6 +41,7 @@ Hue Correction can also be applied separately:
 Hue Correction can be used with any of RenoDX's built in tonemappers:
 
 ```hlsl
+    renodx::tonemap::renodrt::NeutralSDR(untonemapped)
     renodx::tonemap::Reinhard(untonemapped)
     renodx::tonemap::uncharted2::BT709(untonemapped)
     renodx::tonemap::ACESFittedAP1(untonemapped)

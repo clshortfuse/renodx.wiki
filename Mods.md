@@ -115,7 +115,7 @@
 | Amid Evil                                 | :white_check_mark: |                                                                                             |
 | Bloodstained: Ritual of the Night         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Clash: Artifacts of Chaos                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
-| Crash Bandicoot 4: It's About Time        | :white_check_mark: |
+| Crash Bandicoot 4: It's About Time        | :white_check_mark: | 
 |
 | Crisis Core : FF7 Reunion                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Dragon Ball Z: Kakarot                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.                                                 |

@@ -161,7 +161,7 @@
 | :------------------------------------------ | :-------------------------------------- | :----------------------------------------------------------- | :----------------: |
 | CONTROL - HDR Ultrawide DLSS RT Patch       | Pumbo                                   | [Nexus Mods](https://www.nexusmods.com/control/mods/90)      | :white_check_mark: |
 | DS2LightingEngine SotFS                     | Ganaboy                                 | [Nexus Mods](https://www.nexusmods.com/darksouls2/mods/1146) |   :construction:   |
-| Kingdom Come: Deliverance - Luma Native HDR | Lilium & Ersh                           | [discord](https://discord.com/channels/1161035767917850784/1277368582535381012)                                                             |   :construction:   |
+| Kingdom Come: Deliverance - Luma Native HDR | Lilium & Ersh                           | [Discord](https://discord.com/channels/1161035767917850784/1277368582535381012)                                                             |   :construction:   |
 | Prey Remastered - Luma                      | Pumbo & Ersh                            | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)    | :white_check_mark: |
 | Starfield Luma - Native HDR and more        | Ersh, Pumbo, Nukem, Lilium, & ShortFuse | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)  | :white_check_mark: |
 

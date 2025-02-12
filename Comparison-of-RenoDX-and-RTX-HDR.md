@@ -31,7 +31,7 @@
 
 * RTX HDR, on the other hand, emphasizes ease of use and compatibility, though it can have significant performance costs.
 
-### ## Customization vs. Brightness:
+### Customization vs. Brightness:
 * RenoDX offers extensive customization options, allowing users to tailor the HDR settings to their specific preferences. This level of control can result in a more balanced and satisfying HDR experience.
 
 * RTX HDR's ability to produce very bright images can sometimes lead to overbrightening, which is generally considered undesirable and may detract from the overall visual experience.

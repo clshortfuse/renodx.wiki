@@ -152,7 +152,7 @@
 | Vampyr                                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR.                                 |
 | Visions of Mana                           | :white_check_mark: |                                                                                             |
 | Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                   |
-| Wuthering Waves                           |   :construction:   | Missing output shaders, Hook with SpecialK                                                  |
+| Wuthering Waves                           | :white_check_mark: | Upgrade R10G10B10A2_UNORM by Ratio, Rename Reshade to d3d12.dll                             |
 
 *Note: Snapshot builds may not be stable*
 

@@ -1,4 +1,21 @@
+
+# Installation
+
+* Install [Reshade with full add-on support](https://reshade.me/downloads/ReShade_Setup_Addon.exe).
+
+* Copy `.addon64` or `.addon32` file in the game folder where Reshade is installed.
+
+_
+
+**Specific installation instructions can be present on NEXUSMODS pages.** **Related HDR mods are present at the bottom of the List.** 
+
+You can join the HDR DEN Discord where the mods are being developped by clicking [HERE.](https://discord.gg/RjEmFCAtr3)
+
+*Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
+
+
 # List
+
 
 | Name                                                | Maintainer       | Links                                                                                                                                                                                                                                                                                      |                                   Status                                    |
 | :-------------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------: |
@@ -156,14 +173,6 @@
 | Visions of Mana                           | :white_check_mark: |                                                                                             |
 | Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                   |
 | Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll                                                      |
-
-*Note: Snapshot builds may not be stable*
-
-# Installation
-
-* Install [Reshade with full add-on support](https://reshade.me/downloads/ReShade_Setup_Addon.exe).
-
-* Copy `.addon64` or `.addon32` file in the game folder where Reshade is installed.
 
 
 ***

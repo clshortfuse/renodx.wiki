@@ -9,7 +9,7 @@ _
 
 **Specific installation instructions can be present on NEXUSMODS pages.** **Related HDR mods are present at the bottom of the List.** 
 
-You can join the HDR DEN Discord where the mods are being developed by clicking [HERE.](https://discord.gg/RjEmFCAtr3)
+You can join the HDR DEN Discord where the mods are being developed by clicking [HERE.](https://discord.gg/5WZXDpmbpP)
 
 *Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
 

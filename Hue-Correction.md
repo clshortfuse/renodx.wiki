@@ -18,8 +18,8 @@ Adding Hue Correction to your RenoDX project involves only a few lines of code a
 Add these 3 lines to your config builder to control hue correction with a variable `toneMapHueCorrection`:
 ```hlsl
     config.hue_correction_type = renodx::tonemap::config::hue_correction_type::CUSTOM;
-    config.hue_correction_color = renodx::tonemap::Reinhard(untonemapped);
-    config.hue_correction_strength = injectedData.toneMapHueCorrection;
+    config.hue_correction_color = renodx::tonemap::Reinhard(untonemapped); // The tonemapper used for hue correction
+    config.hue_correction_strength = injectedData.toneMapHueCorrection; // Hue correction strength can be hard coded or set to a cbuffer/user setting
 ```
 Hue Correction is also part of the `UserColorGrading()` function:
 ```hlsl

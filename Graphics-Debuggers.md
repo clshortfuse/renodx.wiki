@@ -13,7 +13,8 @@
 
 - Works for both DX11 and DX12, SM5 and SM6!
 
-**How to read cbuffer values using Renderdoc**: https://www.youtube.com/watch?v=LPOjaNuYgu4&feature=youtu.be
+**How to read cbuffer values using Renderdoc**: 
+[![How to read cbuffer values using Renderdoc](https://img.youtube.com/vi/LPOjaNuYgu4/maxresdefault.jpg)](https://www.youtube.com/watch?v=LPOjaNuYgu4)
 
 
 # Nvidia Nsight

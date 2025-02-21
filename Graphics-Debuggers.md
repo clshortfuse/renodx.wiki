@@ -23,3 +23,9 @@
 - Download link: https://developer.nvidia.com/nsight-graphics/get-started
 
 -- Not really suggested, since you're unable to dump shaders with Nsight.
+
+
+
+
+test:
+https://github.com/user-attachments/assets/66f725b3-3f42-4060-b995-006ea1e076ba

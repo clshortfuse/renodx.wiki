@@ -159,12 +159,13 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Ghostrunner 2                             | :white_check_mark: | Limited to BT709                                                                            |
 | Guilty Gear Strive                        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some corruption in character selection. Tension meter is bright. |
 | Infinity Nikki                            | :white_check_mark: |                                                                                             |
+| The Invincible                            | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Journey to the Savage Planet              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Hi-Fi Rush                                |   :construction:   |                                                                                             |
 | Kena: Bridge of Spirits                   | :white_check_mark: |                                                                                             |
 | Kingdom Hearts III                        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Has issues with texture flickering.                              |
 | Life is Strange: True Colors              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
-| The Thaumaturge                           | :white_check_mark: |                                                                                             |
+| The Thaumaturge                           |   :construction:   | Upgrade R10G10B10A2_UNORM. Some scenes are clamped.                                                                                           |
 | The Outer Worlds                          |   :construction:   | UI Brightness slider affects luminance of in-game lights                                    |
 | The Outer Worlds: Spacer's Choice Edition |   :construction:   | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_                 |
 | Persona 3 Reload                          |   :construction:   | Upgrade B8G8R8A8_TYPELESS, map background is bright when animating in                       |

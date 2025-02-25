@@ -147,8 +147,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
 - **RTX 4000/5000 series GPUs notes**: 
-
--- Upgrade `R10G10B10A2_UNORM` to `output size` if you get a black screen when launching a game with the mod
+    - Upgrade `R10G10B10A2_UNORM` to `output size` if you get a black screen when launching a game with the mod
 
 | Name                                      |       Status       | Notes                                                                                       |
 | :---------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------ |

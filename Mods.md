@@ -154,6 +154,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | :---------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------ |
 | Amid Evil                                 | :white_check_mark: |                                                                                             |
 | Abiotic Factor                            | :white_check_mark: | Use DX11, Upgrading seems to work, color grading does not                                   |
+| BLACKTAIL                                 | :white_check_mark: |                                                                                         |
 | Bloodstained: Ritual of the Night         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Clash: Artifacts of Chaos                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Crash Bandicoot 4: It's About Time        | :white_check_mark: |                                                                                             |

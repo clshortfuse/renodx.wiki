@@ -183,6 +183,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | The Thaumaturge                           |   :construction:   | Upgrade R10G10B10A2_UNORM. Some scenes are clamped.                                         |
 | The Outer Worlds                          |   :construction:   | UI Brightness slider affects luminance of in-game lights                                    |
 | The Outer Worlds: Spacer's Choice Edition |   :construction:   | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_                 |
+| Pacific Drive                             | :construction:     | Upgrade B8G8R8A8_TYPELESS, Output Size.                                                                                             |
 | Persona 3 Reload                          |   :construction:   | Upgrade B8G8R8A8_TYPELESS, map background is bright when animating in                       |
 | Psychonauts 2                             | :white_check_mark: |                                                                                             |
 | Redout 2                                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS, may crash                                                        |

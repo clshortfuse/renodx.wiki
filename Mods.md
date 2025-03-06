@@ -194,6 +194,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Stray                                     | :white_check_mark: |                                                                                             |
 | Supraland                                 | :white_check_mark: |                                                                                             |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                              |
 | The Gunk                                  | :white_check_mark: |                                                                                             |
 | Twin Mirror                               | :white_check_mark: |                                                                                             |
 | Vampyr                                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR.                                 |

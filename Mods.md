@@ -162,12 +162,14 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | :---------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------ |
 | Amid Evil                                 | :white_check_mark: |                                                                                             |
 | Abiotic Factor                            | :white_check_mark: | Use DX11, Upgrading seems to work, color grading does not                                   |
+| Age of Darkness: Final Stand              | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS (Output Ratio).                                                                                            |
 | BLACKTAIL                                 | :white_check_mark: |                                                                                             |
 | Bloodstained: Ritual of the Night         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Clash: Artifacts of Chaos                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Crash Bandicoot 4: It's About Time        | :white_check_mark: |                                                                                             |
 | Crisis Core : FF7 Reunion                 | :white_check_mark: |                                                                                             |
 | Dragon Ball Z: Kakarot                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.                                                 |
+| Deadlink                                  | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS (any size), DX12.                                                 |
 | Echo Point Nova                           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Evil West                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Ghostrunner                               | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS. DX12 crashes, use DX11                                           |
@@ -197,6 +199,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                              |
 | The Gunk                                  | :white_check_mark: |                                                                                             |
+| Trepang2                                  | :white_check_mark: |  Works out of the box.                                                                                         |
 | Twin Mirror                               | :white_check_mark: |                                                                                             |
 | Vampyr                                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR.                                 |
 | Visions of Mana                           | :white_check_mark: |                                                                                             |

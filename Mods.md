@@ -168,6 +168,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Clash: Artifacts of Chaos                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
 | Crash Bandicoot 4: It's About Time        | :white_check_mark: |                                                                                             |
 | Crisis Core : FF7 Reunion                 | :white_check_mark: |                                                                                             |
+| Chorus                                    | :construction:     | Peak, paperwhite and hud sliders work in main menu scene but are borked in-game. Highlights are controlled by UI slider in-game and some clamping is going on, upgrades do not help.                                                                                            |
 | Dragon Ball Z: Kakarot                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Some off colors.                                                 |
 | Deadlink                                  | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS (any size), DX12.                                                 |
 | Echo Point Nova                           | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
@@ -182,6 +183,8 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Kena: Bridge of Spirits                   | :white_check_mark: |                                                                                             |
 | Kingdom Hearts III                        |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Has issues with texture flickering.                              |
 | Life is Strange: True Colors              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                   |
+| LEGO 2K Drive                             | :white_check_mark: | Works out of the box, although there might be some clamping on certain headlights on vehicles.                                                                 |
+| Lightyear Frontier                        | :white_check_mark: | Use DX11, DX12 crashes. Upgrade R8G8B8A8_TYPLESS (any size). If game is too dark at lauch, raise brightness in settings.                                                                   |
 | The Thaumaturge                           |   :construction:   | Upgrade R10G10B10A2_UNORM. Some scenes are clamped.                                         |
 | The Outer Worlds                          |   :construction:   | UI Brightness slider affects luminance of in-game lights                                    |
 | The Outer Worlds: Spacer's Choice Edition |   :construction:   | Pink-ish hue applied to LUT's on _Emerald Vale_, _Byzantium_, and _Monarch_                 |

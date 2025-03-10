@@ -53,6 +53,8 @@ ShaderInjectData shader_injection;
 ```
 
 ```cpp
+
+// DX11 Only
 #define UpgradeRTVReplaceShader(value)       \
   {                                          \
       value,                                 \

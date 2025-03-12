@@ -121,7 +121,7 @@ In certain cases, the game render may already be **clipped** or **tonemapped** b
 
 ---
 
-## **10. Linking to Code Implementation**
+## **10. Code Implementation**
 To enable the swapchain proxy in RenoDX, specific configurations and shaders must be added to your project. For detailed code examples and explanations, visit:  
 **[Link Placeholder for Code Explanations]**
 

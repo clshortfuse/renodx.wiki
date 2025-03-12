@@ -1,17 +1,3 @@
-# Table of Contents
-
-1. [Introduction to RenoDX and HDR](#1-introduction-to-renodx-and-hdr)
-2. [Understanding the Limitations of RGBA8U Swapchains](#2-understanding-the-limitations-of-rgba8u-swapchains)
-3. [Transitioning to Floating-Point Formats](#3-transitioning-to-floating-point-formats)
-4. [Using Proxy Resources with HDR Swapchains](#4-using-proxy-resources-with-hdr-swapchains)
-5. [Impact of Moving the Texture Pipeline to Floating-Point](#5-impact-of-moving-the-texture-pipeline-to-floating-point)
-6. [Tonemapping SDR Games for HDR](#6-tonemapping-sdr-games-for-hdr)
-7. [Swapchain Proxy Pixel Shader for Format Conversion](#7-swapchain-proxy-pixel-shader-for-format-conversion)
-8. [Independent Tonemapping and Scaling for Game Render and UI](#8-independent-tonemapping-and-scaling-for-game-render-and-ui)
-9. [Extra Considerations: Clipped or Tonemapped Game Renders](#9-extra-considerations-clipped-or-tonemapped-game-renders)
-10. [Linking to Code Implementation](#10-linking-to-code-implementation)
-
-
 ## **1. Introduction to RenoDX and HDR**
 RenoDX is a powerful tool designed to enhance HDR (High Dynamic Range) rendering in games, enabling improvements even for titles originally developed for SDR (Standard Dynamic Range). HDR delivers a richer visual experience by expanding the color gamut and increasing luminance ranges, resulting in more vibrant colors and realistic brightness.
 

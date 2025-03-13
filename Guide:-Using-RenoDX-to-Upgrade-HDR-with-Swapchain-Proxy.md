@@ -101,8 +101,7 @@ Texture2D t0 : register(t0);  // Input texture
 SamplerState s0 : register(s0);  // Sampler state
 
 float4 main(float4 vpos : SV_POSITION, float2 uv : TEXCOORD0) : SV_TARGET {
-    float3 color = t0.Sample(s0, uv).rgb;
-    return float4(SwapChainPass(color).rgb, 1.f);
+  return renodx::draw::SwapChainPass(t0.Sample(s0, uv));
 }
 ```
 

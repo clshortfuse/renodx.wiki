@@ -22,6 +22,9 @@ This guide focuses on how to customize `SwapChainPass` using the relevant variab
 | `swap_chain_encoding`               | `RENODX_SWAP_CHAIN_ENCODING`                 | `ENCODING_SCRGB`                    | Defines the encoding format for the swapchain output (e.g., scRGB, PQ).         |
 | `swap_chain_encoding_color_space`   | `RENODX_SWAP_CHAIN_ENCODING_COLOR_SPACE`     | `COLOR_SPACE_BT709`                 | Sets the target color space for encoding the output.                            |
 
+
+Values can be found in [renodx::shaders::draw](https://github.com/clshortfuse/renodx/blob/main/src/shaders/draw.hlsl)
+
 ---
 
 ### **How to Use Defines**

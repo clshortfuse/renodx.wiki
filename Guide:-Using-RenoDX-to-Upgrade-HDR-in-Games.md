@@ -64,7 +64,7 @@ Tonemapping plays a critical role in adapting SDR games to HDR displays:
 
 1. **User-Defined Peak Nits**: Instead of tonemapping to SDR's reference white (1.0), shaders are modified to target peak luminance values based on user settings. This allows for accurate scaling of bright highlights.
 
-2. **Selective Gamma Encoding**: Modified shaders tonemap to HDR values in gamma space, enabling seamless blending with unmodified components like UI elements, which continue rendering in traditional gamma space.
+2. **Selective Gamma Encoding**: Modified shaders tonemap to HDR values and finalize in gamma space, enabling seamless blending with unmodified components like UI elements, which continue rendering in traditional gamma space.
 
 3. **Utilizing Perceptual Color Spaces**:  
    By leveraging **perceptual color spaces** like BT2020 instead of limiting tonemapping to BT709, it becomes possible to achieve **faithful, high dynamic range tonemapping**. This approach expands the color gamut and utilizes wider dynamic ranges to represent varying levels of contrast and luminance accurately.  

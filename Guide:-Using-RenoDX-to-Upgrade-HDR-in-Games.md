@@ -84,7 +84,7 @@ The **swapchain proxy** uses a dedicated **pixel shader** to handle the conversi
 
 2. **Handling Gamma Mismatches**:  
    - Any **gamma mismatches** within the pipeline, such as **sRGB (standard gamma curve)** and **Gamma 2.2**, are addressed here.  
-   - The shader adjusts mismatched gamma values, ensuring consistent output and preventing artifacts caused by discrepancies in gamma encoding.
+   - The shader adjusts mismatched gamma values, ensuring consistent output and preventing unintended luminance values caused by discrepancies in gamma encoding.
 
 3. **Output Format Encoding**:  
    After handling gamma mismatches, the shader encodes the processed data into the appropriate HDR format, such as **RGB10A2 for HDR10** or **linear scRGB**, depending on the target display.

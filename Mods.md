@@ -214,6 +214,8 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Remnant 2                          | :white_check_mark: |          Upgrade R10G10B10A2_UNORM, output size                                                                                                                                                                            |
 | Sand Land                                 | :white_check_mark: |                                                                                                                                                                                      
 |
+| South of Midnight                         | :white_check_mark: |                                                                                                                                                                                      
+|
 | Scarlet Nexus                             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken.                                                                                                                           |
 | Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |

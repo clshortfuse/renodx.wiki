@@ -196,8 +196,8 @@ struct ShaderInjectData {
 ```
 In shader.hlsl:
 ```cpp
-grained_color = renodx::effects::ApplyFilmGrain(
-        linearInput,
+float3 grained_color = renodx::effects::ApplyFilmGrain(
+        linearInput.rgb,
         TEXCOORD.xy,
         CUSTOM_RANDOM,
         CUSTOM_FILM_GRAIN_STRENGTH * 0.03f);

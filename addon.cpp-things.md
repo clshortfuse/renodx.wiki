@@ -170,6 +170,8 @@ void OnPresent(
     const reshade::api::rect* dest_rect,
     uint32_t dirty_rect_count,
     const reshade::api::rect* dirty_rects) {
+    static std::mt19937 random_generator(std::chrono::system_clock::now().time_since_epoch().count());
+    static auto random_range = static_cast<float>(std::mt19937::max() - std::mt19937::min());
   CUSTOM_RANDOM = static_cast<float>(random_generator() + std::mt19937::min()) / random_range;
 }
 

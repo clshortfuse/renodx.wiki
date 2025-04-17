@@ -237,6 +237,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Supraland                                 | :white_check_mark: |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |
+| The Eternal Cylinder                      | :white_check_mark: |                                                                                                                                                               |
 | The Gunk                                  | :white_check_mark: |
 | Thymesia                                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.
 | Tokyo Xtreme Racer                        | :white_check_mark: | Dx11, R10_UNORM upgrade

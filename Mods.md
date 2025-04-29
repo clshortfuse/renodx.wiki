@@ -246,6 +246,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Spyro Reignited Trilogy                   |   :construction:   |
+| SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated      |   :construction:   | Upgrade B8G8R8A8_TYPELESS
 | Stray                                     | :white_check_mark: |
 | Supraland                                 | :white_check_mark: |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |

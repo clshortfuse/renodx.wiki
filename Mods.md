@@ -202,6 +202,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Abiotic Factor                            | :white_check_mark: | Use DX11, Upgrading seems to work, color grading does not                                                                                                                            |
 | Age of Darkness: Final Stand              | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS (Output Ratio).                                                                                                                                            |
 | Asterigos: Curse of the Stars             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
+| Astroneer                                 |   :construction:   | Upgrade B8G8R8A8_TYPELESS (Output Size). Loading, backpack, mission log text glitches                                                                                                                                         |
 | BIOMUTANT                                 |   :construction:   |                                                                                                                                                                                      |
 | BLACKTAIL                                 | :white_check_mark: |                                                                                                                                                                                      |
 | Bloodstained: Ritual of the Night         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
@@ -248,7 +249,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Spyro Reignited Trilogy                   |   :construction:   |
 | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated      |   :construction:   | Upgrade B8G8R8A8_TYPELESS
-| Stray                                     | :white_check_mark: |
+| Stray                                     | :white_check_mark: | Works out of the box
 | Supraland                                 | :white_check_mark: |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |

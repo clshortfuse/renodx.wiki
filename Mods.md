@@ -247,10 +247,11 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Ready or Not                                 | :construction: |  Sliders only apply on scene change, or exiting back out to the main menu.                                                                                                                        |
 | Returnal                                 | :construction: | Upgrade B8G8R8A8_TYPELESS. Disable HDR in the game's setting. The game will auto-enable HDR every launch!                                                                                                                                             |
 | Sand Land                                 | :white_check_mark: |
-| South of Midnight                         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS, output ratio
 | Scarlet Nexus                             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken.                                                                                                                           |
 | Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
+| Solar Ash                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
 | Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
+| South of Midnight                         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS, output ratio
 | Spyro Reignited Trilogy                   |   :construction:   |
 | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated      |   :construction:   | Upgrade B8G8R8A8_TYPELESS
 | Stray                                     | :white_check_mark: | Works out of the box

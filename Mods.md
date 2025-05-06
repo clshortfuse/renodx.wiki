@@ -264,9 +264,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |
 | Tell Me Why                               | :white_check_mark: |
 | The Eternal Cylinder                      | :white_check_mark: |                                                                                                                                                               |
-| The Smurfs - Dreams
-| :White_Check_Mark: | Upgrade B8G8R8A8_TYPELESS (Output Size), R10G10B10A2_UNORM (Output Size). UI brightness slider affects FMVs.
-|
+| The Smurfs - Dreams.                      | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size), R10G10B10A2_UNORM (Output Size). UI brightness slider affects FMVs. |
 | The Gunk                                  | :white_check_mark: |
 | Thymesia                                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.
 | Tokyo Xtreme Racer                        | :white_check_mark: | Dx11, R10_UNORM upgrade

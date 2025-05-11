@@ -267,7 +267,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Supraland                                 | :white_check_mark: |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Styx: Shards of Darkness                      | :construction: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
-| Sword and Fairy 7                      | :construction: |                                                                                                                                                         |
+| Sword and Fairy 7                      | :construction: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |
 | Tell Me Why                               | :white_check_mark: |
 | The Eternal Cylinder                      | :white_check_mark: |                                                                                                                                                               |

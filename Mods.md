@@ -258,6 +258,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Scarlet Nexus                             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken.                                                                                                                           |
 | Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Solar Ash                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
+| Split Fiction                       | :construction: | Disable the game's native hdr. Sliders might apply only on scene change                                                                                                                                                            |
 | Soulstice                                 | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | South of Midnight                         | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS, output ratio
 | Spyro Reignited Trilogy                   |   :construction:   |
@@ -265,6 +266,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Stray                                     | :white_check_mark: | Works out of the box
 | Supraland                                 | :white_check_mark: |
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
+| Styx: Shards of Darkness                      | :construction: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |
 | Tell Me Why                               | :white_check_mark: |
 | The Eternal Cylinder                      | :white_check_mark: |                                                                                                                                                               |

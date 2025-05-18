@@ -203,6 +203,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | :---------------------------------------- | :----------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Amid Evil                                 | :white_check_mark: |                                                                                                                                                                                      |
 | Abiotic Factor                            | :white_check_mark: | Use DX11, Upgrading seems to work, color grading does not                                                                                                                            |
+| ABZU                                      | :white_check_mark: |                                                                                                                            |
 | Age of Darkness: Final Stand              | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS (Output Ratio).                                                                                                                                            |
 | Ashen                                     | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
 | Asterigos: Curse of the Stars             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
@@ -268,12 +269,14 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | System Shock Remake                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Styx: Shards of Darkness                      | :construction: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | Sword and Fairy 7                      | :construction: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
+| Tales of Arise                            |   :construction:   | The bloom occasionally freaks out.                                                                                                         |
 | Tales of Kenzera: ZAU                     |   :construction:   | Upgrade B8G8R8A8_TYPELESS, Output Size. XESS Crashes, but FSR and DLSS work.                                                                                                         |
 | Tell Me Why                               | :white_check_mark: |
 | The Eternal Cylinder                      | :white_check_mark: |                                                                                                                                                               |
 | The Expanse: A Telltale Series            | :white_check_mark: |                                                                                                                                                               |
-| The Smurfs - Dreams                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size), R10G10B10A2_UNORM (Output Size). UI brightness slider affects FMVs. |
 | The Gunk                                  | :white_check_mark: |
+| The Occupation                            | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
+| The Smurfs - Dreams                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size), R10G10B10A2_UNORM (Output Size). UI brightness slider affects FMVs. |
 | Thymesia                                  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.
 | Tokyo Xtreme Racer                        | :white_check_mark: | Dx11, R10_UNORM upgrade
 | Trek to Yomi                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.

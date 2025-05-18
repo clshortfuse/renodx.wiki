@@ -284,7 +284,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Trek to Yomi                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.
 | Trepang2                                  | :white_check_mark: | Works out of the box.                                                                                                                                                                |
 | Twin Mirror                               | :white_check_mark: |
-| Vampyr                                    |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Detective vision limited to SDR.                                                                                                                          |
+| Vampyr                                    | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.                                                                                                                          |
 | Visions of Mana                           | :white_check_mark: |
 | Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                                                                                                            |
 | Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll. Auto upgrades R10G10B10A2_UNORM (Output Size).                                                                                                                                               |

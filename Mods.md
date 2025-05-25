@@ -275,7 +275,10 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Returnal                                  |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Disable HDR in the game's setting. The game will auto-enable HDR every launch!                                                                                                                                             |
 | Romancing Saga 2                          | :white_check_mark: |                                                                                                                                                                                      |
 | RuneScape: Dragonwilds                    |   :construction:   | If the game is unstable, switch over to DX11 mode in game settings. Sliders only apply on scene change, or exiting back out to the main menu.                                                                                                                                           |
+| Sackboy: A Big Adventure                  | :white_check_mark: |
+|
 | Sand Land                                 | :white_check_mark: |
+|
 | Scarlet Nexus                             |   :construction:   | Upgrade B8G8R8A8_TYPELESS. Visual Novel scenes are broken.                                                                                                                           |
 | Severed Steel                             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS                                                                                                                                                            |
 | The Smurfs - Dreams                       | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size), R10G10B10A2_UNORM (Output Size). UI brightness slider affects FMVs. |

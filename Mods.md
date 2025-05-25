@@ -302,7 +302,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Vampyr                                    | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.                                                                                                                          |
 | Visions of Mana                           | :white_check_mark: |
 | Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                                                                                                            |
-| Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll. Auto upgrades R10G10B10A2_UNORM (Output Size).                                                                                                                                               |
+| Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll. Auto upgrades R10G10B10A2_UNORM (Output Size). Upgrade R8G8B8A8_TYPELESS. Some effects will cause clamping.                                                                                                                                               |
 
 
 ***

@@ -22,6 +22,15 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 
 # List
 
+### Legend
+
+:white_check_mark:: Polished mod
+
+:construction:: In progress, or otherwise exhibiting potentially deal-breaking issues.
+
+[:white_check_mark:](# "") or [:construction:](# ""): Hover mouse for a note
+
+[](#)
 
 | Name                                                           | Maintainer               | Links                                                                                                                                                                                                                                                                                      |                                                      Status                                                       |
 | :------------------------------------------------------------- | :----------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------: |

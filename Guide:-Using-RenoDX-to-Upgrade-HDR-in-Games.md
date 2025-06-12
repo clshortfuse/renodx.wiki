@@ -64,10 +64,10 @@ Tonemapping plays a critical role in adapting SDR games to HDR displays:
 
 1. **User-Defined Peak Nits**: Instead of tonemapping to SDR's reference white (1.0), shaders are modified to target peak luminance values based on user settings. This allows for accurate scaling of bright highlights.
 
-2. **Selective Gamma Encoding**: Modified shaders tonemap to HDR values and finalize in gamma space, enabling seamless blending with unmodified components like UI elements, which continue rendering in traditional gamma space.
+2. **Selective Gamma Encoding**: Modified shaders tonemap to HDR values and finalize in gamma or SRGB encoding, enabling seamless blending with unmodified components like UI elements, which continue rendering in traditional gamma encoding.
 
 3. **Utilizing Perceptual Color Spaces**:  
-   By leveraging **perceptual color spaces** like BT2020 instead of limiting tonemapping to BT709, it becomes possible to achieve **faithful, high dynamic range tonemapping**. This approach expands the color gamut and utilizes wider dynamic ranges to represent varying levels of contrast and luminance accurately.  
+   By leveraging **perceptual color spaces** like OKLAB or ICtCP instead of limiting tonemapping to BT709, it becomes possible to achieve **faithful, high dynamic range tonemapping**. This approach expands the color gamut and utilizes wider dynamic ranges to represent varying levels of contrast and luminance accurately.  
    - The goal is not to **overcolor** or **oversaturate** the original image but to deliver more **perceptually accurate results**. This ensures natural rendering of colors and brightness levels, enhancing the game's visual fidelity without altering its artistic intent.
 
 4. **Final Format Conversion**: Before the intermediate or proxy texture writes to the swapchain, gamma-encoded values are converted to the proper format for output:
@@ -83,7 +83,7 @@ The **swapchain proxy** uses a dedicated **pixel shader** to handle the conversi
    The proxy pixel shader processes floating-point gamma values, ensuring proper handling of HDR luminance and color gamut before encoding into the swapchain format.
 
 2. **Handling Gamma Mismatches**:  
-   - Any **gamma mismatches** within the pipeline, such as **sRGB (standard gamma curve)** and **Gamma 2.2**, are addressed here.  
+   - Any **gamma mismatches** within the pipeline, such as usage of **sRGB** and **Gamma 2.2**, are addressed here.  
    - The shader adjusts mismatched gamma values, ensuring consistent output and preventing unintended luminance values caused by discrepancies in gamma encoding.
 
 3. **Output Format Encoding**:  

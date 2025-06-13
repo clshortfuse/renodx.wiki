@@ -353,7 +353,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | We Happy Few                              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                                            |
 | Weird West                                | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                                            |
 | Witchfire                                 | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                                                                                                            |
-| Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll. Auto upgrades R10G10B10A2_UNORM (Output Size). Upgrade R8G8B8A8_TYPELESS. Some effects will cause clamping.                                                                                                                                               |
+| Wuthering Waves                           | :white_check_mark: | Rename Reshade (dxgi.dll) to d3d12.dll. Auto upgrades R10G10B10A2_UNORM and R8G8B8A8_TYPELESS. Some effects will cause clamping. DO NOT USE the Global Filter option or it will break the mod. Delete localstorage.db if you already used it.                                                                                                                                                |
 
 
 ***

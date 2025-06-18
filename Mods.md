@@ -240,7 +240,6 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Asterigos: Curse of the Stars             | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                            |
 | Astroneer                                 |   :construction:   | Upgrade B8G8R8A8_TYPELESS (Output Size). Loading, backpack, mission log text glitches                                                                                                                                         |
 | Atomic Heart                              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size) and R10G10B10A2_UNORM (Output Size)
-|
 | The Awesome Adventures of Captain Spirit  | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS (Output Size).                                                                                                                                         |
 | BIOMUTANT                                 |   :construction:   |                                                                                                                                                                                      |
 | BLACKTAIL                                 | :white_check_mark: |                                                                                                                                                                                      |

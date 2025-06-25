@@ -58,3 +58,8 @@ When=Early
 This only applies to both Method 2 options.
 
 If nothing listed resolves the crashing, try resetting your config and trying again to be sure no mistakes were made. If that doesn't work, it may not be a solvable problem.
+
+## "Why is this such a headache"
+For many RenoDX mods, the swapchain needs to be upgraded to support HDR. Special K also messes with the swapchain in various ways (virtually always beneficial in a vacuum). However, having two separate mods messing with the same parts of the game can be a recipe for disaster. Most compatibility issues seem to arise from RenoDX needing to upgrade the swapchain. The extent of the issue is entirely game dependent, and sometimes cannot be remedied without updates to either RenoDX or Special K.
+
+The methods listed in this guide are, essentially, pulling the levers that are available to us to try to stumble our way into a compatible configuration. Essentially we're trying to alter when/how these two pieces of software attempt to alter the game. The good news is that compatibility for modding games with preexisting Native HDR should be pretty much 100%.

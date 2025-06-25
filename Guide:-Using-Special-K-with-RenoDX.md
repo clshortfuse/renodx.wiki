@@ -41,6 +41,7 @@ Open the SK HDR settings (ctrl + shift + h, by default).
 - If None is selected, try selecting either HDR10 or scRGB (restart may be required), and apply the above steps to the respective mode.
 
 > "SK is loading, but ReShade isn't injecting with Method 2"
+
 This usually means that the ReShade dll needs to be moved to a new folder for SK to see it. This may require some experimentation, but try moving the reshade dll to the root folder or into a "bin" folder if one exists. If you can't figure this out, try the Alternate method.
 
 > "My game is crashing at startup"

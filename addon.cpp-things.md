@@ -149,12 +149,14 @@ In addon.cpp:
 #include "../../utils/random.hpp"
 
 // slider
-    CreateDefault50PercentSetting({
-        .key = "FxGrainStrength",
-        .binding = &shader_injection.custom_grain_strength,
-        .label = "Grain Strength",
-        .section = "Effects",
-    }),
+        renodx::templates::settings::CreateSetting({
+            .key = "FxGrainStrength",
+            .binding = &shader_injection.custom_grain_strength,
+            .default_value = 0.f,
+            .label = "Grain Strength",
+            .section = "Effects",
+            .parse = [](float value) { return value * 0.01f; },
+        }),
 
 // in DllMain:
 

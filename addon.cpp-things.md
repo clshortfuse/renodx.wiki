@@ -146,53 +146,32 @@ BOOL APIENTRY DllMain(HMODULE h_module, DWORD fdw_reason, LPVOID lpv_reserved) {
 In addon.cpp:
 ```cpp
 // at the top
-#define NOMINMAX
-
-#include <chrono>
-#include <random>
+#include "../../utils/random.hpp"
 
 // slider
-    new renodx::utils::settings::Setting{
-        .key = "FxFilmGrainStrength",
-        .binding = &CUSTOM_FILM_GRAIN_STRENGTH,
-        .default_value = 50.f,
-        .label = "Film Grain Strength",
+    CreateDefault50PercentSetting({
+        .key = "FxGrainStrength",
+        .binding = &shader_injection.custom_grain_strength,
+        .label = "Grain Strength",
         .section = "Effects",
-        .max = 100.f,
-        .parse = [](float value) { return value * 0.02f; },
-    },
+    }),
 
-// function
-void OnPresent(
-    reshade::api::command_queue* queue,
-    reshade::api::swapchain* swapchain,
-    const reshade::api::rect* source_rect,
-    const reshade::api::rect* dest_rect,
-    uint32_t dirty_rect_count,
-    const reshade::api::rect* dirty_rects) {
-    static std::mt19937 random_generator(std::chrono::system_clock::now().time_since_epoch().count());
-    static auto random_range = static_cast<float>(std::mt19937::max() - std::mt19937::min());
-  CUSTOM_RANDOM = static_cast<float>(random_generator() + std::mt19937::min()) / random_range;
-}
+// in DllMain:
 
-// load/unload function in DllMain
-      reshade::register_event<reshade::addon_event::present>(OnPresent);
-      break;
-    case DLL_PROCESS_DETACH:
-      reshade::unregister_addon(h_module);
-      reshade::unregister_event<reshade::addon_event::present>(OnPresent);
-      break;
-  }
+renodx::utils::random::binds.push_back(&shader_injection.custom_random);
+
+renodx::utils::random::Use(fdw_reason);
+
 ```
 In shared.h:
 ```cpp
-#define CUSTOM_FILM_GRAIN_STRENGTH             shader_injection.custom_film_grain_strength
+#define CUSTOM_GRAIN_STRENGTH             shader_injection.custom_grain_strength
 #define CUSTOM_RANDOM                          shader_injection.custom_random
 
 // Must be 32bit aligned
 // Should be 4x32
 struct ShaderInjectData {
-  float custom_film_grain_strength;
+  float custom_grain_strength;
   float custom_random;
 };
 ```

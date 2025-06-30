@@ -357,6 +357,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | Tokyo Xtreme Racer                        | :white_check_mark: | DX11 - Upgrade R10G10B10A2_UNORM.
 | Trek to Yomi                              | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.
 | Trepang2                                  | :white_check_mark: | Works out of the box.                                                                                                                                                                |
+| The Turing Test                           | :white_check_mark: | Works out of the box.                                                                                                                                                            |
 | Twin Mirror                               | :white_check_mark: |
 | Vampyr                                    | :white_check_mark: | Upgrade B8G8R8A8_TYPELESS.                                                                                                                          |
 | Visions of Mana                           | :white_check_mark: |

@@ -24,7 +24,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 
 ### Legend
 
-:white_check_mark:: Playable
+:white_check_mark:: Working, Playable
 
 :construction:: In progress, lacking testing, or otherwise exhibiting potentially deal-breaking issues.
 

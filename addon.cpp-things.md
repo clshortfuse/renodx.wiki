@@ -183,5 +183,5 @@ float3 grained_color = renodx::effects::ApplyFilmGrain(
         linearColor.rgb,
         TEXCOORD.xy,
         CUSTOM_RANDOM,
-        CUSTOM_FILM_GRAIN_STRENGTH * 0.03f);
+        CUSTOM_GRAIN_STRENGTH * 0.03f);
 ```

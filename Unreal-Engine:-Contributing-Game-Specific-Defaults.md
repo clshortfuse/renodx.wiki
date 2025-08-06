@@ -1,5 +1,3 @@
-# Contributing Game Specific Defaults for the Unreal Engine Mod
-
 1. Launch the game with ReShade and the Unreal Engine addon installed.
 2. Open up ReShade, go to the Log tab, search "default settings". Copy down the name in parenthesis after the exe name. This is the product name.
 3. Fill out the following code with the project name and required upgrades, maintaining formatting and special characters as presented:

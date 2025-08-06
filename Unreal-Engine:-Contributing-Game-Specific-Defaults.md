@@ -2,13 +2,13 @@
 2. Open up ReShade, go to the Log tab, search "default settings". Copy down the name in parenthesis after the exe name. This is the product name.
 3. Fill out the following code with the project name and required upgrades, maintaining formatting and special characters as presented:
 
-        ```cpp
+        
 		{
             "Product Name",
             {
                 {"Upgrade_Example", UPGRADE_TYPE_EXAMPLE},
             },
-        },```
+        },
 		
 ## Upgrade Examples
 

@@ -53,7 +53,7 @@ Make sure you try all of the installation methods first. If all of them crash, o
 Architecture=x64
 Filename=ReShade64.dll
 Role=ThirdParty
-When=Early
+When=Lazy
 ```
 
 This only applies to both Method 2 options.

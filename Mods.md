@@ -410,7 +410,7 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 | What Remains of Edith Finch                                                          | :white_check_mark: | Works out of the box.                                                                                                                                                                                     |
 | Witchfire                                                                            | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                                                                                                                                 |
 
-| Name                                                                                                        |       Status       | Notes                                                                                                                                   |### Unity Engine
+### Unity Engine
 [Discord](https://discord.com/channels/1161035767917850784/1398229844722057327)
 
 - Avoid Exclusive Fullscreen Mode.

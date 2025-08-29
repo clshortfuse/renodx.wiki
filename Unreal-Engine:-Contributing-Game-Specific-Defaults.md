@@ -32,4 +32,4 @@ UPGRADE_TYPE_ANY
 
 {"ForceBorderless", 0.f},
 
-Example commit: [[text](https://github.com/clshortfuse/renodx/commit/958761806621a9049723c258c59ac4bd51451fcd)](https://github.com/clshortfuse/renodx/commit/958761806621a9049723c258c59ac4bd51451fcd)
+Example commit: https://github.com/clshortfuse/renodx/commit/958761806621a9049723c258c59ac4bd51451fcd

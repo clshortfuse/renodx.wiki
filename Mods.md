@@ -258,7 +258,12 @@ You can join the HDR DEN Discord where the mods are being developed by clicking 
 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
+:warning: :warning:
+
 - If you get a black screen when launching a game with the Unreal Engine mod, upgrade `R10G10B10A2_UNORM` to `output size`.
+- in Most UNREAL ENGINE 5 Games, sliders only apply on scene change, or exiting back out to the main menu even if it's not mentionned in the per game notes.
+
+:warning: :warning:
 
 | Name                                                                                 |       Status       | Notes                                                                                                                                                                                                     |
 | :----------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

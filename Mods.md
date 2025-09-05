@@ -261,7 +261,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 :warning: :warning:
 
-- If you get a black screen when launching a game with the Unreal Engine mod, upgrade `R10G10B10A2_UNORM` to `output size`.
+- If you get a black screen when launching a game with the Unreal Engine mod, upgrade `R10G10B10A2_UNORM` to `output size`, the upgrades sliders can be unlocked by changing the `Settings Mode` from `Simple` to `Advanced`, then restart the game to apply changes. 
 - in Most UNREAL ENGINE 5 Games, sliders only apply on scene change, or exiting back out to the main menu even if it's not mentionned in the per game notes.
 
 :warning: :warning:

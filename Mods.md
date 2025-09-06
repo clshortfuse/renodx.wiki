@@ -692,7 +692,11 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 | Name                                                     | Maintainer                              | Links                                                                           |       Status       |
 | :------------------------------------------------------- | :-------------------------------------- | :------------------------------------------------------------------------------ | :----------------: |
 | CONTROL - HDR Ultrawide DLSS RT Patch                    | Pumbo                                   | [Nexus Mods](https://www.nexusmods.com/control/mods/90)                         | :white_check_mark: |
-| DS2LightingEngine SotFS                                  | Ganaboy                                 | [Nexus Mods](https://www.nexusmods.com/darksouls2/mods/1146)                    |   :construction:   |
+| DS2LightingEngine SotFS                                  | Ganaboy (ragevitamins)                                 | [Nexus Mods](https://www.nexusmods.com/darksouls2/mods/1146)                    |   :construction:   |
+| DS3LightingEngine (light)
+| Ganaboy (Ragevitamins)                                 | [Discord](https://discord.com/channels/1107739159180873789/1107959206939742228)                    |   :construction:   |
+| SekiroRendererUpdate
+| Ganaboy (Ragevitamins)                                 | [Discord](https://discord.com/channels/1107739159180873789/1107959206939742228/1329707816960917525)                    |   :construction:   |
 | Kingdom Come: Deliverance - Luma Native HDR (Steam ONLY) | Lilium & Ersh                           | [Discord](https://discord.com/channels/1161035767917850784/1277368582535381012) |   :construction:   |
 | Prey Remastered - Luma                                   | Pumbo & Ersh                            | [Nexus Mods](https://www.nexusmods.com/prey2017/mods/149)                       | :white_check_mark: |
 | Starfield Luma - Native HDR and more                     | Ersh, Pumbo, Nukem, Lilium, & ShortFuse | [Nexus Mods](https://www.nexusmods.com/starfield/mods/4821)                     | :white_check_mark: |

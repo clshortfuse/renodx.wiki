@@ -261,23 +261,25 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
-# ⚠️⚠️ Unreal Engine Mod Warnings ⚠️⚠️
+<h2>⚠️⚠️ Unreal Engine Mod Warnings ⚠️⚠️</h2>
 
-> ### 🖥️ Black Screen on Launch
+> **🖥️ Black Screen on Launch**  
 > Upgrade **`R10G10B10A2_UNORM` → `output size`**  
-> 
-> 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*. Then restart the game for upgrade to take effect.
+>  
+> 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.  
+> Then restart the game for the upgrade to take effect.
 
 ---
 
-> ### 🎮 Unreal Engine 5 Slider Behavior
-> In most **UE5 games**, sliders only apply when changing scenes or going back to the main menu —  **even if this is not mentioned in the per-game notes.**
-> 
-> 
+> **🎮 Unreal Engine 5 Slider Behavior**  
+> In most **UE5 games**, sliders only apply when changing scenes or going back to the main menu —  
+> **even if this is not mentioned in the per-game notes.**  
+>  
 > They typically take effect when:  
 > • 🔄 Loading a save / changing scenes  
 > • 🔄 Adjusting graphics settings  
 > • ↩️ Returning to the main menu
+
 
 
 | Name                                                                                 |       Status       | Notes                                                                                                                                                                                                     |

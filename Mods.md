@@ -440,11 +440,10 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 | What Remains of Edith Finch                                                          | :white_check_mark: | Works out of the box.                                                                                                                                                                                     |
 | Witchfire                                                                            | :white_check_mark: | Upgrade R10G10B10A2_UNORM                                                                                                                                                                                 |
 
-### Unity Engine
-[Discord](https://discord.com/channels/1161035767917850784/1398229844722057327)
+### Unity Engine [![![Discord](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://discord.gg/F6AUTeWJHM)
 
-- Avoid Exclusive Fullscreen Mode.
-- Crash when using XeSS => update libxess.dll in game folder (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll)
+> - Avoid Exclusive Fullscreen Mode.
+> - Crash when using XeSS => update libxess.dll in game folder (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll))
 
 | Name                                                                                                        |       Status       | Notes                                                                                                                                   |
 | :---------------------------------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------- |

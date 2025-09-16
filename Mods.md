@@ -443,8 +443,22 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ### Unity Engine [![![Discord](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://discord.gg/F6AUTeWJHM)
 
-> - Avoid Exclusive Fullscreen Mode.
-> - Crash when using XeSS => update libxess.dll in game folder (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll))
+⚠️⚠️ **UNITY ENGINE MOD WARNINGS** ⚠️⚠️  
+
+> **🖥️ Clamped Nits In Games**  
+> Upgrade **`R8G8B8A8_TYPELESS` → `output size`**  
+>  
+> If limited to **BT.709** (even with saturation cranked to max), add **`R11G11B10_FLOAT`**.
+>
+> 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.  
+> Then restart the game for the upgrade to take effect.  
+
+---
+
+> **⚙️ Additional Notes**  
+> • 🚫 Avoid Exclusive Fullscreen Mode  
+> • 💥 Crash when using XeSS → update **`libxess.dll`** in the game folder  (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll))
+
 
 | Name                                                                                                        |       Status       | Notes                                                                                                                                   |
 | :---------------------------------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------- |
@@ -596,7 +610,8 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 | Kona II: Brume                                                                                              |   :construction:   | Upgrade R8G8B8A8_TYPELESS                                                                                                               |
 | LASERS                                                                                                      |   :construction:   | Upgrade R8G8B8A8_TYPELESS                                                                                                               |
 | Last Epoch                                                                                                  | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS                                                                                                               |
-| LEGO® Bricktales                                                                                            | :white_check_mark: | Upgrade ??????????????                                                                                                                  |
+| LEGO® Bricktales                                                                                            | :white_check_mark: | Upgrade ??????????????        
+| LEGO® Voyagers                                                                                              | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS, and Enable Swapchain Proxy                                                                                                                |
 | Little Big Adventure - Twinsen's Quest                                                                      |   :construction:   | Upgrade R8G8B8A8_TYPELESS (Output ratio) & R10G10B10A2_TYPELESS                                                                         |
 | Little Kitty, Big City                                                                                      |   :construction:   | Upgrade R8G8B8A8_TYPELESS & R11G11B10_FLOAT                                                                                             |
 | Little Noah: Scion of Paradise                                                                              |   :construction:   | Upgrade R8G8B8A8_TYPELESS & R11G11B10_FLOAT                                                                                             |

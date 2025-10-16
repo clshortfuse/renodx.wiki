@@ -462,7 +462,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ⚠️⚠️ **UNITY ENGINE MOD WARNINGS** ⚠️⚠️  
  
-> If limited to **BT.709** (even with saturation cranked to max), add **`R11G11B10_FLOAT`**.
+> If limited to **BT.709** (even with saturation cranked to max), Upragde **`R11G11B10_FLOAT`**.
 >
 > 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.
 > Then restart the game for the upgrade to take effect.  

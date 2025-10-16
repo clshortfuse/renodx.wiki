@@ -1,9 +1,9 @@
 # Comparison of RenoDX and RTX HDR
 **Introduction:** In the realm of HDR (High Dynamic Range) technology, both RenoDX and RTX HDR stand out as significant tools for enhancing gaming experiences. While each has its unique features and strengths, choosing the right one depends on various factors, including the user's preferences, hardware setup, and specific requirements. This page delves into a detailed comparison of RenoDX and RTX HDR, highlighting their key differences and advantages.
 
-## Video Showcase(clickable image) : [![RENODX VS RTX HDR](https://i.ytimg.com/vi/htWYRe-hy00/maxresdefault.jpg)](https://www.youtube.com/watch?v=htWYRe-hy00 "SDR vs RTX HDR vs NATIVE HDR Comparison")
+## Video Showcase(clickable image) : [![RENODX VS RTX HDR](https://i.ytimg.com/vi/jDxpz_G98d8/maxresdefault.jpg)](https://www.youtube.com/watch?v=jDxpz_G98d8 "SDR/RENODX/RTX HDR/SPECIAL K")
 
-## RenoDX:
+## RenoDX: 
 ### Accuracy and Customization:
 * **True-to-Life HDR:** RenoDX is renowned for its accuracy in HDR implementation. It aims to provide a more true-to-life HDR experience by accurately mapping brightness levels and colors, making it an excellent choice for users who prioritize visual fidelity.
 

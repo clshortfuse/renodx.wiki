@@ -272,7 +272,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
-> ⚠️⚠️ $\color{Red}\large{\textbf{UNREAL ENGINE MOD WARNINGS}}$ ⚠️⚠️  
+> [!WARNING]
 > 
 > **🖥️ Black Screen on Launch**  
 > Upgrade **`R10G10B10A2_UNORM` → `output size`**  
@@ -281,7 +281,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > Then restart the game for the upgrade to take effect.
 
 ---
-
+> [!NOTE]
 > **🎮 Unreal Engine 5 Slider Behavior**  
 > In most **UE5 games**, sliders only apply when changing scenes or going back to the main menu — **even if this is not mentioned in the per-game notes.**   
 >  

@@ -273,7 +273,8 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
 > [!WARNING]
-> 
+> **⚠️⚠️ UNREAL ENGINE MOD WARNINGS ⚠️⚠️**  
+>  
 > **🖥️ Black Screen on Launch**  
 > Upgrade **`R10G10B10A2_UNORM` → `output size`**  
 >  
@@ -467,7 +468,8 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 64-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
 
 > [!WARNING]
->
+> **⚠️⚠️ UNITY ENGINE MOD WARNINGS ⚠️⚠️**
+>  
 > If limited to **BT.709** (even with saturation cranked to max), Upgrade **`R11G11B10_FLOAT`**.
 >
 > 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.

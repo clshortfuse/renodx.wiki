@@ -466,15 +466,15 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 ### Unity Engine
 64-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
 
-⚠️⚠️ **UNITY ENGINE MOD WARNINGS** ⚠️⚠️  
- 
+> [!WARNING]
+>
 > If limited to **BT.709** (even with saturation cranked to max), Upgrade **`R11G11B10_FLOAT`**.
 >
 > 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.
 > Then restart the game for the upgrade to take effect.  
 ---
 
-> **⚙️ Additional Notes**  
+> [!NOTE]
 > • 🚫 Avoid Exclusive Fullscreen Mode  
 > • :sunny: Game's brightness/contrast/gamma setting should be set to default in most cases  
 > • 💥 Crash when using XeSS → update **`libxess.dll`** in the game folder  (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll))

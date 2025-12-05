@@ -296,7 +296,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > [!NOTE]
 >**The list below does no represent all the games potentially working with the Unreal Engine plugin, it's only a list maintained by users.**
 >
->**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump Lutbuilders' and share them on the Discord so they are added.**
+>**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump LUT Shaders' and share them on the Discord so they are added.**
 
 | Name                                                                                 | Status             | Notes                                       |
 | :----------------------------------------------------------------------------------- | :----------------: | :----------------------------------------- |
@@ -492,7 +492,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > [!NOTE]
 >**The list below does no represent all the games potentially working with the Unity Engine plugin, it's only a list maintained by users.**
 >
->**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump Lutbuilders' and share them on the Discord so they are added.**
+>**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump LUT Shaders' and share them on the Discord so they are added.**
 
 | Name                                                                                                        |       Status       | Notes                                                                                                                                                                            |
 | :---------------------------------------------------------------------------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -293,7 +293,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > • ↩️ Returning to the main menu
 
 ---
-
+> [!NOTE]
 >**The list below does no represent all the games potentially working with the Unreal Engine plugin, it's only a list maintained by users.**
 >
 >**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump Lutbuilders' and share them on the Discord so they are added.**
@@ -489,7 +489,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > • 💥 Crash when using XeSS → update **`libxess.dll`** in the game folder  (latest available [here](https://github.com/intel/xess/raw/refs/heads/main/bin/libxess.dll))
 
 ---
-
+> [!NOTE]
 >**The list below does no represent all the games potentially working with the Unity Engine plugin, it's only a list maintained by users.**
 >
 >**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump Lutbuilders' and share them on the Discord so they are added.**

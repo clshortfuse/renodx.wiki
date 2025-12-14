@@ -284,9 +284,8 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.  
 > Then restart the game for the upgrade to take effect.
 >
-> **🖥️ DLSS FG Not Working Properly (Flickering or other odd behavior)**  
-> Replace DLSSG DLL to the older 3.8.x version (locks to FG x 2) 
-> Or use DLSS FIX (beta) available on the discord
+> **🖥️ DLSS FG not working properly (Flickering or other odd behavior)**  
+> Replace DLSSG DLL to the older 3.8.x version (locks to FG x 2) or use DLSS FIX (beta) available on the discord
 
 ---
 > [!NOTE]

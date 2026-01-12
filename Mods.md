@@ -2,9 +2,9 @@
 
 RenoDX works as an addon for ReShade, meaning it uses ReShade's hooks and functions to dig deep into a game in order to inject rewritten shaders and more.
 
-* Install [Reshade 6.5.1+ with full add-on support](https://reshade.me/downloads/ReShade_Setup_Addon.exe). No shaders necessary. Select the game executable which is usually found by the installer, or pick the executable manually. If installing against Xbox, target `gamelaunchhelper.exe`.
+* Install [Reshade 6.6.2+ with full add-on support](https://reshade.me/downloads/ReShade_Setup_Addon.exe). No shaders necessary. Select the game executable which is usually found by the installer, or pick the executable manually. If installing against Xbox, target `gamelaunchhelper.exe`.
 
-* Download the addon file from the list below, either clicking the Snapshot badge or from the [Releases](https://github.com/clshortfuse/renodx/releases) page.
+* Download the addon file from the list below by clicking the Snapshot/Nexus/Discord badges.
 
 * Copy the `.addon64` or `.addon32` file into the game folder where Reshade is installed.
 

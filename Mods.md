@@ -14,6 +14,8 @@ _
 
 **Specific installation instructions can be present on NEXUSMODS pages.** **Related HDR mods are present at the bottom of the List.** 
 
+⚠️⚠️  **If you have a washed out image, disable AUTOHDR and RTX HDR to avoid double tonemapping** ⚠️⚠️
+
 You can join the RENODX Discord where the mods are being developed by clicking [HERE.](https://discord.gg/gF4GRJWZ2A)
 
 *Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*

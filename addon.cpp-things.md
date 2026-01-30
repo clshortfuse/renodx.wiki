@@ -323,7 +323,8 @@ BOOL APIENTRY DllMain(HMODULE h_module, DWORD fdw_reason, LPVOID lpv_reserved) {
     case DLL_PROCESS_ATTACH:
 		// ...
 	  renodx::mods::swapchain::SetUseHDR10();
-      reshade::register_event<reshade::addon_event::present>(OnPresent);
+          renodx::utils::settings::on_preset_changed_callbacks.emplace_back(&HandleOutputModeChange); // SDR presets
+          reshade::register_event<reshade::addon_event::present>(OnPresent);
 		// ...
       break;
     case DLL_PROCESS_DETACH:

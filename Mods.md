@@ -32,7 +32,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 :skull:: Mod is deprecated or completely dysfunctional.
 
-[:white_check_mark:](# "") or [:construction:](# ""): Hover mouse for a note
+[:white_check_mark:](# "") or [:construction:](# "") or [:skull:](# ""): Hover mouse for a note
 
 [](#)
 

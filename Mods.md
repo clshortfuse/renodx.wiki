@@ -30,6 +30,8 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 :construction:: In progress, lacking testing, or otherwise exhibiting potentially deal-breaking issues.
 
+:skull:: Mod is deprecated or completely dysfunctional.
+
 [:white_check_mark:](# "") or [:construction:](# ""): Hover mouse for a note
 
 [](#)

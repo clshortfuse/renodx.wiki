@@ -4,7 +4,7 @@ RenoDX works as an addon for ReShade, meaning it uses ReShade's hooks and functi
 
 * **Easy Installation Process** : 
 
-* [Install the RENODX Commander tool by RankFTW.](https://github.com/RankFTW/RenoDXChecker/releases/tag/RDXC) It will detect your installed games and install reshade and renodx for you if the game is compatible. 
+* [Install the RENODX Commander tool by RankFTW.](https://github.com/RankFTW/RenoDXChecker/releases/tag/RDXC) It will detect your installed games and allow you to install reshade and renodx quickly if the game is compatible. 
 
 * **Manual Installation Process** : 
 

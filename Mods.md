@@ -307,6 +307,16 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
+**DLSSFIX addon for Transformer model DLSS Frame Generation and Multi-Frame generation** [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-dlssfix.addon64)
+
+* DLSS FIX Instructions : <br>
+**Open Reshade.ini and set** <br>
+`[ADDON]` <br>
+`LoadFromDllMain=renodx-dlssfix.addon64` <br><br>
+`[RENODX-DLSSFIX]` <br> 
+`DLSSPath=C:\my_game\the_dlss_folder\nvngx_dlss.dll` <br>
+`StreamlinePath=C:\my_game\the_streamline_folder\sl.interposer.dll`
+
 > [!WARNING]
 > **⚠️⚠️ UNREAL ENGINE MOD WARNINGS ⚠️⚠️**  
 >  
@@ -317,8 +327,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 > Then restart the game for the upgrade to take effect.
 >
 > **🖥️ DLSS FG not working properly (Flickering or other odd behavior)**  
-> Replace DLSSG DLL to the older 3.8.x version (locks to FG x 2) or use DLSS FIX (beta) available on the discord
-
+> use [DLSSFIX addon](https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-dlssfix.addon64) or Replace DLSSG DLL to the older 3.8.x version (older dll locks you to FG x 2)
 ---
 > [!NOTE]
 > **🎮 Unreal Engine 5 Slider Behavior**  

@@ -26,7 +26,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 *Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
 
-*Warning for Linux users: Mods using scRGB output have limited support compared to HDR10 (PQ). You can check the output format with Lilium's HDR analysis shaders, which can be installed via the Reshade Setup (requires d3dcompiler_47 to be installed in the prefix using protontricks).*
+*Warning for Linux users: Using DLSS and RenoDX together can cause crashes and might require force-disabling DLSS to be able to boot the game and change settings. Using launch options: "PROTON_DISABLE_NVAPI=1 %command%"*
 
 # List
 

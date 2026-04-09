@@ -20,7 +20,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 *Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
 
-*Warning for Linux users: Using DLSS and RenoDX together can cause crashes and might require force-disabling DLSS to be able to boot the game and change settings. Using launch options: "PROTON_DISABLE_NVAPI=1 %command%"*
+*Warning for Linux users: Using DLSS and RenoDX together can cause crashes and might require switching to gamescope or force-disabling DLSS to be able to boot the game and change settings. Using launch options: "PROTON_DISABLE_NVAPI=1 %command%"*
 
 # List
 

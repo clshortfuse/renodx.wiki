@@ -1,4 +1,4 @@
-## # Installation
+# Installation
 
 RenoDX works as an addon for ReShade, meaning it uses ReShade's hooks and functions to dig deep into a game in order to inject rewritten shaders and more.
 

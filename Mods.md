@@ -20,7 +20,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 *Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
 
-*Warning for Linux users: Using DLSS and RenoDX together with Wayland HDR can crash some games. Using gamescope or trying a nightly build of ReShade can mitigate issues for now.*
+*Warning for Linux users: Using DLSS and RenoDX together with Wayland HDR can crash some games. Using gamescope, disabling nvapi with PROTON_DISABLE_NVAPI=1 and/or trying a nightly build of ReShade can mitigate issues for now.*
 
 # List
 

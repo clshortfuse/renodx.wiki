@@ -300,16 +300,33 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 
 ### Unreal Engine [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Funrealengine&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-unrealengine.addon64)
 
-**DLSSFIX addon for Transformer model DLSS Frame Generation and Multi-Frame generation** [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Faddons%2Fdlssfix&label=Snapshot)](https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-dlssfix.addon64)
-
-* DLSS FIX Instructions : <br>
-**Open Reshade.ini and set** <br>
-`[ADDON]` <br>
-`LoadFromDllMain=renodx-dlssfix.addon64` <br><br>
-`[RENODX-DLSSFIX]` <br> 
-`DLSSPath=C:\my_game\the_dlss_folder\nvngx_dlss.dll` <br>
-`StreamlinePath=C:\my_game\the_streamline_folder\sl.interposer.dll`
-
+> [!TIP]
+> **🚀 DLSSFIX Addon for Transformer DLSS Frame Generation / Multi-Frame Generation** [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Faddons%2Fdlssfix&label=Snapshot)](https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-dlssfix.addon64)
+>
+> Use this addon if:
+> - DLSS Frame Generation flickers
+> - Multi-Frame Generation behaves incorrectly
+> - UE5 games exhibit odd DLSS FG artifacts
+>
+> **Installation**
+>
+> Open `ReShade.ini` and add:
+>
+> ```ini
+> [ADDON]
+> LoadFromDllMain=renodx-dlssfix.addon64
+>
+> [RENODX-DLSSFIX]
+> DLSSPath=C:\my_game\the_dlss_folder\nvngx_dlss.dll
+> StreamlinePath=C:\my_game\the_streamline_folder\sl.interposer.dll
+> ```
+>
+> Replace the example paths above with the actual locations of:
+> - `nvngx_dlss.dll`
+> - `sl.interposer.dll`
+>
+> The addon is primarily intended for newer Transformer-based DLSS FG/MFG implementations.
+---
 > [!WARNING]
 > **⚠️⚠️ UNREAL ENGINE MOD WARNINGS ⚠️⚠️**  
 >  
@@ -413,6 +430,7 @@ You can join the RENODX Discord where the mods are being developed by clicking [
 | The Gunk                                                                             |                               :white_check_mark:                                |
 | Hell is Us                                                                           |                               :white_check_mark:                                | Disable in-game HDR. Tested on demo version. <br>`R10G10B10A2_UNORM` `Output Size`                                                                                                                                                         |
 | Hi-Fi Rush                                                                           |                                 :construction:                                  | Gameplay is clamped to UI brightness. <br> `B8G8R8A8_TYPELESS` `Any Size`                                                                                                                                                                  |
+| Hogwarts Legacy                                                                           |                                 :white_check_mark:                                  | Download the build from RenoDX's Unreal Engine channel linked [here](https://discord.com/channels/1408098019194310818/1411800884303626311/1456454195732549887).                                                                                                                                                                  |
 | Hyper Light Breaker                                                                  |                               :white_check_mark:                                | `B8G8R8A8_TYPELESS` `Output Size`                                                                                                                                                                                                          |
 | The iDOLM@STER: Starlit Season                                                       |                                 :construction:                                  | DX11; refused to boot up DX12 as Low Level Fatal Error Line: 266. Commu's blue lighting, as well for the stage lighting on the top are clamped to UI brightness. <br> `B8G8R8A8_TYPELESS` `Any Size`                                       |
 | Indika                                                                               |                               :white_check_mark:                                | `B8G8R8A8_TYPELESS` `Output Size`                                                                                                                                                                                                          |

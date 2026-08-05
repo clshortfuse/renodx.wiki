@@ -9,18 +9,17 @@ RenoDX works as an addon for ReShade, meaning it uses ReShade's hooks and functi
 * Copy the `.addon64` or `.addon32` file into the game folder where Reshade is installed.
 
 All done! When you boot up the game, RenoDX can be customized by opening the ReShade menu with the Home key.
-
-_
-
-**Specific installation instructions can be present on NEXUSMODS pages.** **Related HDR mods are present at the bottom of the List.** 
-
-⚠️⚠️  **If you have a washed out image, disable AUTOHDR and RTX HDR to avoid double tonemapping** ⚠️⚠️
+***
 
 You can join the RENODX Discord where the mods are being developed by clicking [HERE.](https://discord.com/invite/renodx)
 
-*Note: Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.*
+Snapshot builds may not be stable but are more up to date than NEXUSMODS counterparts.
 
-*Warning for Linux users: Using DLSS and RenoDX together with Wayland HDR can crash some games. Using gamescope, disabling nvapi with PROTON_DISABLE_NVAPI=1 and/or trying a nightly build of ReShade can mitigate issues for now.*
+> [!NOTE] 
+> **Specific installation instructions can be present on NEXUSMODS pages.** **Related HDR mods are present at the bottom of the list.**
+
+>[!WARNING] 
+> **If you have a washed out image, disable AUTOHDR and RTX HDR to avoid double tonemapping.**
 
 # List
 

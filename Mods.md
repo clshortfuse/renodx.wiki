@@ -999,12 +999,20 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 
 ### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
 
-A work-in-progress rework of the generic mod for Unreal Engine.
+A work-in-progress rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
+
 >[!NOTE] 
-> **If you are having issues, your game might require an `Engine.ini` file for optimal HDR support:**
+> **If a game already has native HDR, enable it and set `Upgrade Path: off` in RenoDX to use HDR path.**
+>
+> **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
+  
+>[!NOTE] 
+> **If you are having issues with SDR uprade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support:**
 >
 > **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
 
+> [!WARNING] 
+> **Engine.ini tweaks aren't recommended for UE4 games.** 
 
 **Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
 
@@ -1020,7 +1028,7 @@ r.HDR.UI.CompositeMode=1
 r.LUT.UpdateEveryFrame=1
 ```
 > [!WARNING] 
-> **Make sure to set Engine.ini to "Read-Only"**
+> **Make sure to set Engine.ini to "Read-Only"** 
 
 ***
 

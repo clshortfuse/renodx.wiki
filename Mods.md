@@ -998,8 +998,32 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 | XF Extreme Formula                                                                                          | :white_check_mark: |                                                                                                                                                                                  |
 | Yooka-Replaylee                                                                                             |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                                          |
 
-***
+### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
 
+A work-in-progress rework of the generic mod for Unreal Engine.
+>[!NOTE] 
+> **If you are having issues, your game might require a `Engine.ini` file for optimal HDR support:**
+>
+> **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
+
+
+**Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
+
+```ini
+[SystemSettings]
+r.AllowHDR=1
+r.HDR.EnableHDROutput=1
+r.HDR.Display.OutputDevice=3
+r.HDR.Display.ColorGamut=2
+r.HDR.UI.CompositeMode=1
+
+[/Script/Engine.RendererSettings]
+r.LUT.UpdateEveryFrame=1
+```
+> [!WARNING] 
+> **Make sure to set Engine.ini to "Read-Only"**
+
+***
 
 # Related Mods
 

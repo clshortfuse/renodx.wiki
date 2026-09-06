@@ -559,8 +559,68 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 | What Remains of Edith Finch                                                          |                               :white_check_mark:                                | Works out of the box.                                                                                                                                                                                                                      |
 | Witchfire                                                                            |                               :white_check_mark:                                | `R10G10B10A2_UNORM` `Output Size`                                                                                                                                                                                                          |
 
+### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
+
+A rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
+
+>[!NOTE] 
+> **If a game already has native HDR, enable it and set `Upgrade Path: Off` in RenoDX to use HDR path.**
+>
+> **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
+  
+>[!NOTE] 
+> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support:**
+>
+> **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
+
+> [!WARNING] 
+> **Engine.ini tweaks aren't recommended for UE4 games.** 
+
+**Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
+
+```ini
+[SystemSettings]
+r.AllowHDR=1
+r.HDR.EnableHDROutput=1
+r.HDR.Display.OutputDevice=3
+r.HDR.Display.ColorGamut=2
+r.HDR.UI.CompositeMode=1
+
+[/Script/Engine.RendererSettings]
+r.LUT.UpdateEveryFrame=1
+```
+> [!WARNING] 
+> **Make sure to set Engine.ini to "Read-Only"** 
+
+
+| Name                                                                                                        |       Status       | Notes                                                                                                                                                                            |
+| :---------------------------------------------------------------------------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Abiotic Factor                                                                                              | :white_check_mark: |                                                                                                                                                                                  |
+| ABZÛ                                                                                                        |   :construction:   |                                                                                                                                                                                  |
+| Assetto Corsa Rally                                                                                         | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 
+| Astroneer                                                                                                   |   :construction:   | Grading and flickering issues.                                                                                                                                                                                 |
+| Choo-Choo Charles                                                                                           | :white_check_mark: | Engine.ini, Upgrade Path: Off                                                                                                                                                                                 |
+| Chromatic Conundrum                                                                                         | :white_check_mark: | Upgrade Path: Off                                                                                                                                                                                 |
+| Deep Rock Galactic                                                                                          | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
+| FlyKnight                                                                                                   |   :construction:   |                                                                                                                                                                                  |
+| Ghostrunner                                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
+| Ghostrunner 2                                                                                               |   :construction:   |                                                                                                                                                                                  |
+| Jusant                                                                                                      | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
+| Little Nightmares                                                                                           | :white_check_mark: |                                                                                                                                                                                  |
+| Little Nightmares Enhanced                                                                                  | :white_check_mark: |                                                                                                                                                                                  |
+| Little Nightmares II                                                                                        |   :construction:   | Grading issues.                                                                                                                                                                                 |
+| Little Nightmares II Enhanced                                                                               |   :construction:   | Grading issues.
+| MECCHA CHAMELEON                                                                                            | :white_check_mark: |                                                                                                                                                                                  |
+| Scorn                                                                                                       | :white_check_mark: |                                                                                                                                                                                  |
+| Sifu                                                                                                        |   :construction:   | Limited brightness.                                                                                                                                                                                 |
+| Stray                                                                                                       | :white_check_mark: |                                                                                                                                                                                  |
+| Subnautica 2                                                                                                | :white_check_mark: | Engine.ini, Upgrade Path: Off                                                                                                                                                                                 |
+| The Enjenir                                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
+| Tokyo Xtreme Racer                                                                                          |   :construction:   | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
+| What Remains of Edith Finch                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
+
 ### Unity Engine
-64-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit:[![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
+64-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
 
 > [!WARNING]
 > **⚠️⚠️ UNITY ENGINE MOD WARNINGS ⚠️⚠️**
@@ -996,39 +1056,6 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 | Wizard with a Gun                                                                                           |   :construction:   | Enable Swapchain Proxy. Recommend raising highlights quite a bit as highlights are quite dim otherwise.                                                                              |
 | XF Extreme Formula                                                                                          | :white_check_mark: |                                                                                                                                                                                  |
 | Yooka-Replaylee                                                                                             |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                                          |
-
-### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
-
-A work-in-progress rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
-
->[!NOTE] 
-> **If a game already has native HDR, enable it and set `Upgrade Path: off` in RenoDX to use HDR path.**
->
-> **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
-  
->[!NOTE] 
-> **If you are having issues with SDR uprade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support:**
->
-> **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
-
-> [!WARNING] 
-> **Engine.ini tweaks aren't recommended for UE4 games.** 
-
-**Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
-
-```ini
-[SystemSettings]
-r.AllowHDR=1
-r.HDR.EnableHDROutput=1
-r.HDR.Display.OutputDevice=3
-r.HDR.Display.ColorGamut=2
-r.HDR.UI.CompositeMode=1
-
-[/Script/Engine.RendererSettings]
-r.LUT.UpdateEveryFrame=1
-```
-> [!WARNING] 
-> **Make sure to set Engine.ini to "Read-Only"** 
 
 ***
 

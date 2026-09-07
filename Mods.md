@@ -561,15 +561,19 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 
 ### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
 
-A rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
+>[!NOTE] 
+> **This is a temporary section, UE Extended will merge with the regular UE mod once it's ready.**
+---
+A Work-in-Progress rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
 
+---
 >[!NOTE] 
 > **If a game already has native HDR, enable it and set `Upgrade Path: Off` in RenoDX to use HDR path.**
 >
 > **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
-  
+---
 >[!NOTE] 
-> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support:**
+> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support. Add one or both parts to your `Engine.ini`:**
 >
 > **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
 
@@ -579,6 +583,7 @@ A rework of the generic mod for Unreal Engine. Allows using HDR path instead of 
 **Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
 
 ```ini
+#Enables UE HDR for HDR path in RenoDX, you don't need this for Upgrade Path: On!
 [SystemSettings]
 r.AllowHDR=1
 r.HDR.EnableHDROutput=1
@@ -586,6 +591,7 @@ r.HDR.Display.OutputDevice=3
 r.HDR.Display.ColorGamut=2
 r.HDR.UI.CompositeMode=1
 
+#Enables real-time RenoDX sliders after UE5.3
 [/Script/Engine.RendererSettings]
 r.LUT.UpdateEveryFrame=1
 ```
@@ -598,29 +604,38 @@ r.LUT.UpdateEveryFrame=1
 | Abiotic Factor                                                                                              | :white_check_mark: |                                                                                                                                                                                  |
 | ABZÛ                                                                                                        |   :construction:   |                                                                                                                                                                                  |
 | Assetto Corsa Rally                                                                                         | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 
-| Astroneer                                                                                                   |   :construction:   | Grading and flickering issues.                                                                                                                                                                                 |
+| Astroneer                                                                                                   |   :construction:   | Grading and flickering issues.                                                                                                                                                                                 
+| A Way Out                                                                                                   |   :construction:   | Upgrade Path: On                                                                                                                                                                                 |
+| Black Myth: Wukong                                                                                          | :white_check_mark: | Engine.ini, Upgrade Path: Off. Only add `r.HDR.EnableHDROutput=1` to Engine.ini                                                       
+| Borderlands 4                                                                                               | :white_check_mark: | Native HDR, Upgrade Path: Off
 | Choo-Choo Charles                                                                                           | :white_check_mark: | Engine.ini, Upgrade Path: Off                                                                                                                                                                                 |
 | Chromatic Conundrum                                                                                         | :white_check_mark: | Upgrade Path: Off                                                                                                                                                                                 |
 | Deep Rock Galactic                                                                                          | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
 | FlyKnight                                                                                                   |   :construction:   |                                                                                                                                                                                  |
 | Ghostrunner                                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
 | Ghostrunner 2                                                                                               |   :construction:   |                                                                                                                                                                                  |
+| Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas)                        | :white_check_mark: |                                                                                                                                                                                  |
 | Hi-Fi Rush                                                                                                  |   :construction:   | Upgrade Path: On. <br>Same issue as regular Unreal Engine mod above.
 |The iDOLM@STER: Starlit Season                                                                               |   :construction:   | Upgrade Path: On. <br>Small cameras with multiple idols during certain Commus does not highlight the HDR. <br> In addition, same issues as regular Unreal Engine mod above.
+| It Takes Two                                                                                                |  :construction:    | Upgrade Path: On
 | Jusant                                                                                                      | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
 | Little Nightmares                                                                                           | :white_check_mark: |                                                                                                                                                                                  |
 | Little Nightmares Enhanced                                                                                  | :white_check_mark: |                                                                                                                                                                                  |
 | Little Nightmares II                                                                                        |   :construction:   | Grading issues.                                                                                                                                                                                 |
 | Little Nightmares II Enhanced                                                                               |   :construction:   | Grading issues.
-| MECCHA CHAMELEON                                                                                            | :white_check_mark: |                                                                                                                                                                                  |
+| Mafia: The Old Country                                                                                      | :white_check_mark: | Native HDR, Upgrade Path: Off
+| MECCHA CHAMELEON                                                                                            | :white_check_mark: |                                                                                                                                                                                 
+| RV There Yet                                                                                                | :white_check_mark: | Engine.ini, Upgrade Path: Off
 | Satisfactory                                                                                                | :white_check_mark: | Engine.ini, Upgrade Path: Off
 | Scorn                                                                                                       | :white_check_mark: |                                                                                                                                                                                  |
 | Sifu                                                                                                        |   :construction:   | Limited brightness.                                                                                                                                                                                 |
+| S.T.A.L.K.E.R. 2: Heart of Chornobyl                                                                        | :white_check_mark: | Native HDR, Upgrade Path: Off. 
 | Stray                                                                                                       | :white_check_mark: |                                                                                                                                                                                  |
 | Subnautica 2                                                                                                | :white_check_mark: | Engine.ini, Upgrade Path: Off                                                                                                                                                                                 |
 | The Blood of Dawnwalker                                                                                     |   :construction:   | Engine.ini, Upgrade Path: Off
 | The Enjenir                                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
-| Tokyo Xtreme Racer                                                                                          |   :construction:   | Native HDR, Upgrade Path: Off                                                                                                                                                                                 |
+| Tokyo Xtreme Racer                                                                                          |   :construction:   | Native HDR, Upgrade Path: Off 
+| Until Dawn                                                                                                  | :white_check_mark: | Native HDR, Upgrade Path: Off                                                                                                                                                                               |
 | What Remains of Edith Finch                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
 
 ### Unity Engine
@@ -977,7 +992,7 @@ r.LUT.UpdateEveryFrame=1
 | Spark the Electric Jester 3                                                                                 | :white_check_mark: |                                                                                                                                                                                  |
 | SpeedRunners 2: King of Speed (Demo)                                                                        |   :construction:   |                                                                                                                                                                                  |
 | Spiritfall                                                                                                  | :white_check_mark: | Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy                                                                                                                                  |
-| Spooky's Jump Scare Mansion: HD Renovation                                                                  | :white_check_mark: | Swapchain Encoding: Gamma. Both Compatibility Offsets +1.                                                                                                                                                                               |
+| Spooky's Jump Scare Mansion: HD Renovation                                                                  | :white_check_mark: | Swapchain Encoding: Gamma. Both Compatibility Offsets +1.                                                                                                                                                                                |
 | STAR OCEAN THE SECOND STORY R                                                                               |   :construction:   |                                                                                                                                                                                  |
 | Star Trucker                                                                                                |   :construction:   |                                                                                                                                                                                  |
 | SteamWorld Build                                                                                            |   :construction:   |                                                                                                                                                                                  |

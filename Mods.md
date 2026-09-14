@@ -420,7 +420,7 @@ r.LUT.UpdateEveryFrame=1
 | Tokyo Xtreme Racer                                                                   |   :construction:   | Native HDR                                                                                                                                               |
 | Until Dawn                                                                           | :white_check_mark: | Native HDR                                                                                                                                               |
 | VHOLUME                                                                              | :white_check_mark: |                                                                                                                                                                             |
-| What Remains of Edith Finch                                                          | :white_check_mark: | Upgrade Path: On. <br> `B8G8R8A8_TYPELESS Any Size` <br> `R10G10B10A2_UNORM Any Size`                                                                                                                                                                            |
+| What Remains of Edith Finch                                                          | :white_check_mark: | Upgrade Path: On <details><summary>High DPI scaling users</summary>The game may be clamped for you, even if DPI is overridden to the application. Set system wide DPI scaling to 100% and launch the game once. After that you can bring DPI scaling back. </details>                                                                          |
 
 <details>
 <summary>Legacy Unreal Mod</summary>

@@ -314,6 +314,7 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 ### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
 
 A rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
+
 ---
 >[!NOTE] 
 **Installation with [RHI](https://github.com/RankFTW/RHI) is highly recommened. It simplifies and automates the install on dozens of games.**
@@ -324,12 +325,11 @@ A rework of the generic mod for Unreal Engine. Allows using HDR path instead of 
 > **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
 ---
 >[!NOTE] 
-> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support. Add one or both parts to your `Engine.ini`:**
+> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support.
+> 
+>**Engine.ini tweaks aren't recommended for UE4 games.** 
 >
-> **Set `Upgrade Path: Off` in the RenoDX menu before proceeding.**
-
-> [!WARNING] 
-> **Engine.ini tweaks aren't recommended for UE4 games.** 
+> **Set `Upgrade Path: Off` in the RenoDX menu before proceeding. Add one or both parts to your `Engine.ini`:**
 
 **Create or modify `Engine.ini` in your game's config folder, usually `%localappdata%\[GameName]\Saved\Config\Windows`**
 
@@ -349,14 +349,13 @@ r.LUT.UpdateEveryFrame=1
 > [!WARNING] 
 > **Make sure to set Engine.ini to "Read-Only"** 
 
-
 | Name                                                                                 |       Status       | Notes                                                                                                                                                                       |
 | :----------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Abiotic Factor                                                                       | :white_check_mark: |                                                                                                                                                                             |
 | ABZÛ                                                                                 |   :construction:   |                                                                                                                                                                             |
 | Assetto Corsa Rally                                                                  | :white_check_mark: | Native HDR                                                                                                                                               |
 | Astroneer                                                                            |   :construction:   | Grading and flickering issues.                                                                                                                                              |
-| A Way Out                                                                            |   :construction:   | Upgrade Path: On                                                                                                                                                            |
+| A Way Out                                                                            |   :construction:   | Upgrade Path: On. Lacks testing.                                                                                                                                                           |
 | Black Myth: Wukong                                                                   | :white_check_mark: | Engine.ini, Only add `r.HDR.EnableHDROutput=1` to Engine.ini.                                                                                             |
 | Borderlands 4                                                                        | :white_check_mark: | Native HDR                                                                                                                                               |
 | Bodycam                                                                              | :white_check_mark: | Engine.ini                                                                                                                                               |
@@ -379,17 +378,17 @@ r.LUT.UpdateEveryFrame=1
 | Ghostrunner 2                                                                        |   :construction:   |                                                                                                                                                                             |
 | Ghostwire Tokyo                                                                      | :white_check_mark: | Native HDR                                                                                                                                               |
 | Gothic 1 Remake                                                                      |   :construction:   | Native HDR, Tonemapping issues.                                                                                                                                               |
-| Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas) | :white_check_mark: |                                                                                                                                                                             |
+| Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas) | :white_check_mark: | Upgrade Path: On                                                                                                                                                                            |
 | Grounded 2                                                                           | :white_check_mark: | Engine.ini                                                                                                                                               |
 | Hellblade II: Senua’s Saga                                                           |   :construction:   | Native HDR, Slider do not change in real-time.
 | Hi-Fi Rush                                                                           |   :construction:   | Upgrade Path: On as Engine.ini edits overexposed the shading. Gameplay and highlights are clamped to UI brightness. <br>`Upgrade Copy Destinations` `Off` <br> `R8G8R8A8_TYPELESS` `Any Size`                                                                                                                                       |
 | Hydroneer                                                                            | :white_check_mark: |                                                                                                                                                                             |
 | The iDOLM@STER: Starlit Season                                                       |   :construction:   | Upgrade Path: On as Engine.ini edits overexposed the shading. DX11; refused to boot up DX12 as Low Level Fatal Error Line: 266 <br> Camped to UI brightness has issues with Commu's blue lighting, as well for the stage lighting on the top. Small cameras with multiple idols during certain Commus does not highlight the HDR. <br>`Upgrade Copy Destinations` `Off` <br> `B8G8R8A8_TYPELESS` `Any Size`|
 | inZOI                                                                                | :white_check_mark: | Engine.ini                                                                                                                                                                            |
-| It Takes Two                                                                         | :white_check_mark: |
+| It Takes Two                                                                         | :white_check_mark: | Upgrade Path: On
 | Jusant                                                                               | :white_check_mark: | Native HDR                                                                                                                                               |
-| LEGO® Batman™: Legacy of the Dark Knight                                             |   :construction:   | Native HDR, Slider do not change in real-time.                                                                                                           |
-| Lies of P                                                                            |   :construction:   | Native HDR, Slider do not change in real-time.
+| LEGO® Batman™: Legacy of the Dark Knight                                             |   :construction:   | Native HDR, Sliders do not change in real-time.                                                                                                           |
+| Lies of P                                                                            |   :construction:   | Native HDR, Sliders do not change in real-time.
 | Little Nightmares                                                                    | :white_check_mark: |                                                                                                                                                                             |
 | Little Nightmares Enhanced                                                           | :white_check_mark: |                                                                                                                                                                             |
 | Little Nightmares II                                                                 |   :construction:   | Grading issues.                                                                                                                                                             |
@@ -398,13 +397,13 @@ r.LUT.UpdateEveryFrame=1
 | Mafia: The Old Country                                                               | :white_check_mark: | Native HDR                                                                                                                                               |
 | MECCHA CHAMELEON                                                                     | :white_check_mark: |
 | Mortal Shell II                                                                      | :white_check_mark: | Engine.ini                                                                                                                                               |
-| Motor Town: Behind The Wheel                                                         |   :construction:   | Slider do not change in real-time, UI slider controls paper white.                                                                                                                                              |
+| Motor Town: Behind The Wheel                                                         |   :construction:   | Sliders do not change in real-time, UI slider controls paper white.                                                                                                                                              |
 | Nobody Wants to Die                                                                  | :white_check_mark: | Engine.ini                                                                                                                                               |
 | Pacific Drive                                                                        | :white_check_mark: | Limited brightness. <br> `B8G8R8A8_TYPELESS` `Output Size`                                                                                                                                               |
 | Palworld                                                                             |   :construction:   |
 | Persona 3 Reload                                                                     |   :construction:   | UI issues.                                                                                                                                                                  |
 | Quarantine Zone: The Last Check                                                      | :white_check_mark: | Engine.ini                                                                                                                                               |
-| Ready or Not                                                                         |   :construction:   | Engine.ini                                                                                                                                               |
+| Ready or Not                                                                         |   :construction:   | Engine.ini. Sliders do not change in real-time.                                                                                                                                               |
 | RV There Yet                                                                         | :white_check_mark: | Engine.ini                                                                                                                                               |
 | Satisfactory                                                                         | :white_check_mark: | Engine.ini                                                                                                                                               |
 | Scorn                                                                                | :white_check_mark: |                                                                                                                                                                             |

@@ -313,7 +313,7 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 
 ## Multi-Game Mods
 
-### UE Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
+### Unreal Engine Extended [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fue-extended&label=Snapshot)](https://marat569.github.io/renodx/renodx-ue-extended.addon64)
 
 A rework of the generic mod for Unreal Engine. Allows using HDR path instead of SDR -> HDR upgrade for increased stability and working Frame Generation without the need for DLSSFIX or resource upgrades.
 
@@ -327,7 +327,7 @@ A rework of the generic mod for Unreal Engine. Allows using HDR path instead of 
 > **Some games may have issues with HDR path. If you experience issues with a game, try disabling native HDR and using `Upgrade Path: On` with possible resource upgrades instead.** 
 ---
 >[!NOTE] 
-> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support.
+> **If you are having issues with SDR upgrade path, or non-working real-time sliders, your game might require an `Engine.ini` file for optimal HDR support.**
 > 
 >**Engine.ini tweaks aren't recommended for UE4 games.** 
 >
@@ -350,6 +350,13 @@ r.LUT.UpdateEveryFrame=1
 ```
 > [!WARNING] 
 > **Make sure to set Engine.ini to "Read-Only"** 
+
+> [!NOTE] 
+> **The list below doesn't represent every game working with the mod, this is just what has been tested by the community. You can use the mod on any UE4-5 game. The general order for getting HDR in non-listed games is this**:
+>
+> **Native HDR > Engine.ini HDR (UE5 Only) > and if neither works, Upgrade Path: On with possible resource upgrades. <br>**
+>
+> **If you're still not getting HDR, or having other issues, enable 'Dump LUT Shaders' and share them on the Discord so they are added.**     
 
 | Name                                                                                 |       Status       | Notes                                                                                                                                                                       |
 | :----------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

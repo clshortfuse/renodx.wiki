@@ -204,6 +204,7 @@ Snapshot builds may not be stable but are more up to date than NEXUSMODS counter
 | Monster Hunter Wilds                                                                                         | Ritsu & OopyDoopy (Jon)         | [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/monsterhunterwilds/mods/202?tab=description) &middot; [![Snapshot](https://img.shields.io/github/last-commit/OopyDoopy/renodx?path=src%2Fgames%2Fmhwilds&label=Snapshot)](https://github.com/OopyDoopy/renodx/releases/download/snapshot/renodx-mhwilds.addon64)                          |                                                          :white_check_mark:                                                           |
 | Monster Hunter: World                                                                                        | OopyDoopy (Jon)                 | [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/monsterhunterworld/mods/8395) &middot; [![Snapshot](https://img.shields.io/github/last-commit/OopyDoopy/renodx?path=src%2Fgames%2Fmhworld&label=Snapshot)](https://oopydoopy.github.io/renodx/renodx-mhworld.addon64)                                                                     |                                                          :white_check_mark:                                                           |
 | Need for Speed™ (2016)                                                                                       | Voosh                           | [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/needforspeed2016/mods/97) &middot; [![Snapshot](https://img.shields.io/github/last-commit/clshortfuse/renodx?path=src%2Fgames%2Fnfs16&label=Snapshot)](https://clshortfuse.github.io/renodx/renodx-nfs16.addon64)                                                                         |                                                          :white_check_mark:                                                           |
+| Need for Speed™ Most Wanted (2005)                                                                          | CommandGenius           | [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fnfsmw05&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/nightly-20261008/renodx-nfsmw05.addon32)                                                                                                                                             |                                                         [:construction:](# "Requires DXVK Reshade proxy! Please see instructions down in Source 1 section.")                                                           |
 | NieR Replicant                                                                                               | Akuru                           | [![Snapshot](https://img.shields.io/github/last-commit/akuru-q/renodx?path=src%2Fgames%2Fnierreplicant&label=Snapshot)](https://akuru-q.github.io/renodx/renodx-nierreplicant.addon64)                                                                                                                                                                                                                                                |                                                            :construction:                                                             |
 | Nights of Azure                                                                                              | Marat                           | [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fnightsofazure1&label=Snapshot)](https://marat569.github.io/renodx/renodx-nightsofazure1.addon64)                                                                                                                                                                                                                                            |                                                            :construction:                                                             |
 | Nights of Azure 2: Bride of the New Moon                                                                     | Marat                           | [![Snapshot](https://img.shields.io/github/last-commit/marat569/renodx?path=src%2Fgames%2Fnightsofazure2&label=Snapshot)](https://marat569.github.io/renodx/renodx-nightsofazure2.addon64)                                                                                                                                                                                                                                            |                                                            :construction:                                                             |
@@ -1180,6 +1181,61 @@ r.LUT.UpdateEveryFrame=1
 
 ***
 
+### Source Engine 
+32-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32) | 64-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32)
+
+RenoDX mod for Valve's Source 1 engine. 
+
+---
+>[!WARNING] 
+**⚠️⚠️DXVK Reshade proxy is required!⚠️⚠️**
+
+> **You don't need this on Linux.**
+>
+> **Download [DXVK](https://github.com/doitsujin/dxvk/releases).**
+>
+> **Extract `d3d9.dll` from x32 or x64 folder depending on the game and rename it to `dxgi_dxvk.dll`.**
+>
+> **Paste it into the game's folder, next to the executable (usually /bin for 32-bit games, root folder for 64-bit).**
+>
+> **Edit `reshade.ini` and add the following lines:** 
+>
+```ini
+[GENERAL]
+Disable=1
+
+[PROXY]
+EnableProxyLibrary=1
+ProxyLibrary=dxgi_dxvk.dll
+```
+>**Then create `dxvk.conf` (for 64-bit in the same folder, for 32-bit in the game's main folder, not /bin) and paste the following lines:**
+```ini
+dxgi.deferSurfaceCreation = True
+d3d9.deferSurfaceCreation = True
+```
+---
+>[!NOTE] 
+**Most games require High Dynamic Range in-game setting set to Full for the mod to function properly.**
+
+>[!WARNING] 
+**⚠️⚠️Add `-insecure` launch parameter to disable VAC, as it may be on even in Singleplayer. Avoid playing on anti-cheat protected servers, otherwise you risk getting VAC banned!⚠️⚠️**
+   
+
+| Name                                                                                 |       Status       | Notes                                                                                                                                                                       |
+| :----------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Black Mesa                                                                           | :construction: |                                                                                                                                                                             |
+| Counter Strike: Source                                                               | :white_check_mark: | Some of the maps are LDR, so you won't see many highlights on them.                                                                                                                                                                       |
+| Day of Defeat: Source                                                                | :white_check_mark: |                                                                                                                                                                        
+| Entropy: Zero                                                                        | :white_check_mark: |                                                                                                                                               |
+| Entropy: Zero 2                                                                      | :white_check_mark: |                                                                                                                                               |
+| Garry's Mod                                                                          | :white_check_mark: | Both x32 AND x64. <br> Install x32 version as usual, install Reshade for `gmod.exe` to get 32-bit Reshade and move it to `/bin`. Then install Reshade again for `gmod_win64.exe` to get 64-bit Reshade and move it to `/bin/win64` folder. Install DXVK proxy in both folders. <br> dxvk.conf should be in the root folder, x32 bit installation in `/bin` and x64 installation in `/bin/win64`.                                                                                                                                                |
+| Half Life 2                                                                          | :white_check_mark: |                                                                                                                                               |
+| Left 4 Dead                                                                          | :construction: |  Visual glitches, LDR maps.                                                                                                                                             |
+| Left 4 Dead 2                                                                        | :white_check_mark: |                                                                                                                                               |
+| No More Room in Hell                                                                 | :white_check_mark: |                                                                                                                                                |
+| Portal                                                                               | :white_check_mark: |                                                                                                                                               |
+| Portal 2                                                                             | :white_check_mark: |                                                                                                                                               |
+| Team Fortress 2                                                                      | :white_check_mark: |                                                                                                                                               |
 # Related Mods
 
 | Name                                                     | Maintainer                              | Links                                                                                                                                                             |       Status       |

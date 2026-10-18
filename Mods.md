@@ -452,6 +452,8 @@ r.LUT.UpdateEveryFrame=1
 | The First Berserker: Khazan                                                          |   :construction:   | Upgrade Path: On. Tonemapping issues, Lacks testing.
 | The Blood of Dawnwalker                                                              | :white_check_mark: | Engine.ini                                                                                                                                               |
 | The Enjenir: The Engineering Physics Building Simulator                              | :white_check_mark: | Engine.ini                                                                                                                                                                            |
+| The Forgotten City                                                                   | :white_check_mark: | Upgrade Path: On, `B8G8R8A8_TYPELESS` `Output Size`.                                                                                                                                                                            |
+| THRESHOLD                                                                            | :white_check_mark: | Upgrade Path: On, `B8G8R8A8_TYPELESS` `Output Size`.                                                                                                                                                                            |
 | Tokyo Xtreme Racer                                                                   | :white_check_mark: | Native HDR                                                                                                                                               |
 | Until Dawn                                                                           | :white_check_mark: | Native HDR                                                                                                                                               |
 | VHOLUME                                                                              | :white_check_mark: | Upgrade Path: On                                                                                                                                                                            |
@@ -713,8 +715,6 @@ r.LUT.UpdateEveryFrame=1
 64-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
 
 > [!WARNING]
-> **⚠️⚠️ UNITY ENGINE MOD WARNINGS ⚠️⚠️**
->  
 > If limited to **BT.709** (even with saturation cranked to max), Upgrade **`R11G11B10_FLOAT`**.
 >
 > 🔓 Unlock upgrade sliders by switching **Settings Mode** from *Simple* → *Advanced*.
@@ -728,9 +728,9 @@ r.LUT.UpdateEveryFrame=1
 
 ---
 > [!NOTE]
->**The list below does no represent all the games potentially working with the Unity Engine plugin, it's only a list maintained by users.**
+>**This list below does not represent all the games potentially working with the Unity Engine plugin, it's only a list maintained by users.**
 >
->**You would have to try the game you wish to play. If you don't have HDR, try Upgrades, if Upgrades don't work, you'll have to enable 'Dump LUT Shaders' and share them on the Discord so they are added.**
+>**For games not on the list, they may still work, or the addon might flag specific settings needed. Try upgrading R8G8B8A8_typeless or R10G10B10A2_typeless. If the addon dumps output shaders, zip and post them on the Discord to help expand game support.**
 
 | Name                                                                                                        |       Status       | Notes                                                                                                                                                           |
 | :---------------------------------------------------------------------------------------------------------- | :----------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -739,6 +739,7 @@ r.LUT.UpdateEveryFrame=1
 | 7 Days to Die                                                                                               | :white_check_mark: | If using basic upscaler (Dynamic Resolution or Scale), Enable Swapchain Proxy.                                                                                  |
 | 9 Years of Shadows                                                                                          | :white_check_mark: |                                                                                                                                                                 |
 | A Difficult Game About Climbing                                                                             | :white_check_mark: |                                                                                                                                                                 |
+| A Short Hike                                                                                                | :white_check_mark: | 32-bit. Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.                                                                                                                                                                |
 | AER Memories of Old                                                                                         | :white_check_mark: | 32-bit.                                                                                                                                                         |
 | Aeterna Noctis                                                                                              | :white_check_mark: | Upgrade R8G8B8A8_TYPELESS to Output ratio or Any size                                                                                                           |
 | Afterparty                                                                                                  | :white_check_mark: | Enable Swapchain Proxy                                                                                                                                          |
@@ -789,7 +790,7 @@ r.LUT.UpdateEveryFrame=1
 | Bendy and the Ink Machine                                                                                   |   :construction:   | Enable Swapchain Proxy. Tonemap/color grading not in real time                                                                                                  |
 | Bendy: Lone Wolf                                                                                            |   :construction:   |                                                                                                                                                                 |
 | Bendy: Secrets of the Machine                                                                               |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
-| Besiege                                                                                                     | :white_check_mark: | Enable Swapchain Proxy. Swapchain Encoding: Gamma                                                                                                               |
+| Besiege                                                                                                     | :white_check_mark: | Enable Swapchain Proxy, Swapchain Encoding: Gamma.                                                                                                               |
 | BETON BRUTAL                                                                                                |   :construction:   |                                                                                                                                                                 |
 | Beyond Galaxyland                                                                                           |   :construction:   | Swapchain Encoding: Gamma                                                                                                                                       |
 | Big Walk                                                                                                    | :white_check_mark: |                                                                                                                                                                 |
@@ -852,6 +853,7 @@ r.LUT.UpdateEveryFrame=1
 | Dungeons 2                                                                                                  |   :construction:   | Scaling AND Tonemap offset = 1.  Main Menu will be black, but everything is fine once loaded in game.                                                           |
 | Dungeons 3                                                                                                  |   :construction:   | Swampchain proxy on.                                                                                                                                            |
 | Dungeons 4                                                                                                  |   :construction:   | Change game's Brightness (Gamma) setting to refresh LUT                                                                                                         |
+| DUSK                                                                                                        | :white_check_mark: | Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.                                                                                                                                                                 |
 | Dustborn                                                                                                    |   :construction:   |                                                                                                                                                                 |
 | Dyson Sphere Program                                                                                        |   :construction:   |                                                                                                                                                                 |
 | Dystopika                                                                                                   |   :construction:   | Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT                                                                                                                  |
@@ -880,6 +882,7 @@ r.LUT.UpdateEveryFrame=1
 | Fantasy General II                                                                                          |   :construction:   | Enable Swapchain Proxy                                                                                                                                          |
 | FAR: Lone Sails                                                                                             |   :construction:   | Enable Swapchain Proxy                                                                                                                                          |
 | Fe                                                                                                          |   :construction:   | Enable Swapchain Proxy.                                                                                                                                         |
+| Fear the Spotlight                                                                                          | :white_check_mark: |                                                                                                                                          |
 | Feed the Deep                                                                                               |   :construction:   |                                                                                                                                                                 |
 | Figment                                                                                                     |   :construction:   |                                                                                                                                                                 |
 | Figment 2: Creed Valley                                                                                     |   :construction:   |                                                                                                                                                                 |
@@ -901,6 +904,7 @@ r.LUT.UpdateEveryFrame=1
 | Gods Trigger                                                                                                |   :construction:   |                                                                                                                                                                 |
 | Going Under                                                                                                 |   :construction:   |                                                                                                                                                                 |
 | Golf With Your Friends                                                                                      | :white_check_mark: |                                                                                                                                           |
+| Graveyard Keeper                                                                                            | :white_check_mark: |                                                                                                                                           |
 | Great God Grove                                                                                             |   :construction:   | Upgrade R11G11B10_FLOAT to Output Ratio                                                                                                                         |
 | GRIME                                                                                                       |   :construction:   |                                                                                                                                                                 |
 | Gunfire Reborn                                                                                              |   :construction:   | Upgrade ??????????????                                                                                                                                          |
@@ -930,6 +934,7 @@ r.LUT.UpdateEveryFrame=1
 | I Know a Guy: Shady Life Simulator                                                                                                        |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                        |
 | INCISION                                                                                                    |   :construction:   | Enable Swapchain Proxy                                                                                                                                          |
 | Inertial Drift                                                                                              | :white_check_mark: |                                                                                                                                                                 |
+| Inscryption                                                                                                 | :white_check_mark: | Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.                                                                                                                                                                |
 | In Sound Mind                                                                                               | :white_check_mark: | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Iron Lung                                                                                                   |   :construction:   |                                                                                                                                                                 |
 | IRON NEST: Heavy Turret Simulator                                                                           | :white_check_mark: |                                                                                                                                                                 |
@@ -1077,6 +1082,7 @@ r.LUT.UpdateEveryFrame=1
 | Sker Ritual                                                                                                 | :white_check_mark: | Upgrade R11G11B10_FLOAT. Open game graphic settings and hit Apply to refresh Tonemap/Color grading.                                                             |
 | Silver Pines                                                                                                | :white_check_mark: |                                                                                                                                                                 |
 | Sledders                                                                                                    | :white_check_mark: |                                                                                                                                                                 |
+| Slime Rancher                                                                                               | :white_check_mark: |                                                                                                                                                                 |
 | Snake Force                                                                                                 | :white_check_mark: |                                                                                                                                                                 |
 | SNØ: Ultimate Freeriding                                                                                    | :white_check_mark: |                                                                                                                                                                 |
 | Spellforce Conquest of Eo                                                                                   |   :construction:   | swapchain (enable proxy ?)                                                                                                                                      |
@@ -1110,6 +1116,7 @@ r.LUT.UpdateEveryFrame=1
 | SWORN                                                                                                       |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Syberia - Remastered                                                                                        | :white_check_mark: | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Syberia - The World Before                                                                                  |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
+| Tabletop Simulator                                                                                          | :white_check_mark: |                                                                                                                                            |
 | Tainted Grail: Conquest                                                                                     | :white_check_mark: | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Tainted Grail: The Fall of Avalon                                                                           | :white_check_mark: |                                                                                                                                            |
 | Tales of Berseria Remastered                                                                                | :white_check_mark: | 64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS. FMV anime cutscenes also affected                                                   |
@@ -1131,8 +1138,13 @@ r.LUT.UpdateEveryFrame=1
 | The Pedestrian                                                                                              |   :construction:   | Enable Swapchain Proxy                                                                                                                                          |
 | The Precinct                                                                                                | :white_check_mark: |                                                                                                                                                                 |
 | The Rogue Prince of Persia                                                                                  |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
+| The Room Two                                                                                                |   :construction:   | Swapchain Encoding: Gamma. Some rooms appear to be clamped.                                                                                                                                                                |
+| The Room Three                                                                                              | :white_check_mark: | Swapchain Encoding: Gamma. Some rooms appear to be clamped.                                                                                                                                                                |
+| The Room 4: Old Sins                                                                                        | :white_check_mark: |                                                                                                                                                                |
+| The Séance of Blake Manor                                                                                   | :white_check_mark: |                                                                                                                                                                 |
 | The Universim                                                                                               |   :construction:   |                                                                                                                                                                 |
 | The Upturned                                                                                                |   :construction:   | Upgrade R11G11B10_FLOAT. Compatibility Scaling offset +1                                                                                                        |
+| The Wandering Village                                                                                       |   :construction:   | Enable Swapchain Proxy. Not very bright.                                                                                                                                                                |
 | Timelie                                                                                                     |   :construction:   |                                                                                                                                                                 |
 | Tin Can                                                                                                     |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Tinykin                                                                                                     |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
@@ -1176,6 +1188,7 @@ r.LUT.UpdateEveryFrame=1
 | Windbound                                                                                                   | :white_check_mark: |                                                                                                                                                                 |
 | WitchSpring R - The Story of Pieberry                                                                       |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 | Wizard with a Gun                                                                                           |   :construction:   | Enable Swapchain Proxy. Recommend raising highlights quite a bit as highlights are quite dim otherwise.                                                         |
+| WorldBox - God Simulator                                                                                    | :white_check_mark: | Swapchain Encoding: Gamma.                                                                                                                                                                |
 | XF Extreme Formula                                                                                          | :white_check_mark: |                                                                                                                                                                 |
 | Yooka-Replaylee                                                                                             |   :construction:   | Upgrade R11G11B10_FLOAT                                                                                                                                         |
 
@@ -1184,13 +1197,15 @@ r.LUT.UpdateEveryFrame=1
 ### Source Engine 
 32-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32) | 64-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32)
 
-RenoDX mod for Valve's Source 1 engine. 
+A generic mod for Valve's Source Engine 1.
 
 ---
 >[!WARNING] 
-**⚠️⚠️DXVK Reshade proxy is required!⚠️⚠️**
+**DXVK Reshade proxy is required!**
 
-> **You don't need this on Linux.**
+>[!Note]
+> **You don't need this proxy when using Proton on Linux. Just install like normal and use: ```DXVK_CONFIG="d3d9.deferSurfaceCreation=True" %command%```.**
+
 >
 > **Download [DXVK](https://github.com/doitsujin/dxvk/releases).**
 >
@@ -1215,10 +1230,10 @@ d3d9.deferSurfaceCreation = True
 ```
 ---
 >[!NOTE] 
-**Most games require High Dynamic Range in-game setting set to Full for the mod to function properly.**
+**Most games requires 'High Dynamic Range' to be set to 'Full' in advanced video settings for the mod to function properly.**
 
 >[!WARNING] 
-**⚠️⚠️Add `-insecure` launch parameter to disable VAC, as it may be on even in Singleplayer. Avoid playing on anti-cheat protected servers, otherwise you risk getting VAC banned!⚠️⚠️**
+**Add `-insecure` launch parameter to disable VAC, as it may be on even in singleplayer. Avoid playing on anti-cheat protected servers, otherwise you risk getting VAC banned!**
    
 
 | Name                                                                                 |       Status       | Notes                                                                                                                                                                       |

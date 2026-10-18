@@ -1204,7 +1204,7 @@ A generic mod for Valve's Source Engine 1.
 **DXVK Reshade proxy is required!**
 
 >[!Note]
-> **You don't need this proxy when using Proton on Linux. Just install like normal and use: ```DXVK_CONFIG="d3d9.deferSurfaceCreation=True" %command%```.**
+> **You don't need this proxy when using Proton on Linux. Just use a Proton fork with Wayland HDR support (GE/cachyos/wineland).**
 
 >
 > **Download [DXVK](https://github.com/doitsujin/dxvk/releases).**

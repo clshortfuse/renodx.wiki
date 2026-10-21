@@ -1197,7 +1197,7 @@ r.LUT.UpdateEveryFrame=1
 ***
 
 ### Source Engine 
-32-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32) | 64-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32)
+32-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon32) | 64-bit: [![Snapshot](https://img.shields.io/github/last-commit/CommandGenius/renodx?path=src%2Fgames%2Fsourceengine&label=Snapshot)](https://github.com/CommandGenius/renodx/releases/download/snapshot/renodx-sourceengine.addon64)
 
 A generic mod for Valve's Source Engine 1.
 

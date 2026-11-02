@@ -1246,7 +1246,7 @@ A generic mod for Valve's Source Engine 1.
 >
 > **Extract `d3d9.dll` from x32 or x64 folder depending on the game and rename it to `dxgi_dxvk.dll`.**
 >
-> **Paste it into the game's folder, next to the executable (usually `/bin` for 32-bit games, root folder for 64-bit).**
+> **Paste it into the game's folder (`/bin` for 32-bit games, main folder for 64-bit).**
 >
 > **Edit `reshade.ini` and add the following lines:** 
 >

@@ -742,7 +742,7 @@ r.LUT.UpdateEveryFrame=1
 </details>
 
 ### Unity Engine
-64-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon64) | 32-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
+64-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx/renodx-unityengine.addon64) | 32-bit: [![Snapshot](https://img.shields.io/github/last-commit/notvoosh/renodx-unity?path=src%2Fgames%2Funityengine&label=Snapshot)](https://notvoosh.github.io/renodx-unity/renodx-unityengine.addon32)
 
 > [!WARNING]
 > If limited to **BT.709** (even with saturation cranked to max), Upgrade **`R11G11B10_FLOAT`**.

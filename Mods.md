@@ -1343,7 +1343,7 @@ d3d9.deferSurfaceCreation = True
 | SekiroRendererUpdate                                     | Ganaboy (Ragevitamins)                  | [![Discord](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://discord.gg/BCxEWGKJcD)                                |   :construction:   |
 | Kingdom Come: Deliverance - Luma Native HDR (Steam ONLY) | Lilium & Ersh                           | [![Discord](https://img.shields.io/static/v1?label=Discord&message=Join&color=5865F2&logo=discord)](https://discord.gg/RjEmFCAtr3)                                |   :construction:   |
 | Prey Remastered - Luma                                   | Pumbo & Ersh                            | [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/prey2017/mods/149)    | :white_check_mark: |
-| Luma Framework                                           | Pumbo                                   | [Mods List](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List)                                                                                             | :white_check_mark: |
+| Luma Framework                                           | Pumbo                                   | [Mods List](https://github.com/Filoppi/Luma-Framework/wiki)                                                                                             | :white_check_mark: |
 | Starfield Luma - Native HDR and more                     | Ersh, Pumbo, Nukem, Lilium, & ShortFuse | [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/starfield/mods/4821)  | :white_check_mark: |
 
 # Deprecated mods
